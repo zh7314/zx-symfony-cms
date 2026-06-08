@@ -11,7 +11,7 @@
             "version": "3.4.4",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/composer/semver/3.4.4/composer-semver-3.4.4.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/composer/semver/3.4.4/composer-semver-3.4.4.zip",
                 "reference": "198166618906cb2de69b95d7d47e5fa8aa1b2b95",
                 "shasum": ""
             },
@@ -72,7 +72,7 @@
             "version": "2.6.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/doctrine/collections/2.6.0/doctrine-collections-2.6.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/doctrine/collections/2.6.0/doctrine-collections-2.6.0.zip",
                 "reference": "7713da39d8e237f28411d6a616a3dce5e20d5de2",
                 "shasum": ""
             },
@@ -138,7 +138,7 @@
             "version": "4.4.3",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/doctrine/dbal/4.4.3/doctrine-dbal-4.4.3.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/doctrine/dbal/4.4.3/doctrine-dbal-4.4.3.zip",
                 "reference": "61e730f1658814821a85f2402c945f3883407dec",
                 "shasum": ""
             },
@@ -224,7 +224,7 @@
             "version": "1.1.6",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/doctrine/deprecations/1.1.6/doctrine-deprecations-1.1.6.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/doctrine/deprecations/1.1.6/doctrine-deprecations-1.1.6.zip",
                 "reference": "d4fe3e6fd9bb9e72557a19674f44d8ac7db4c6ca",
                 "shasum": ""
             },
@@ -266,7 +266,7 @@
             "version": "3.2.3",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/doctrine/doctrine-bundle/3.2.3/doctrine-doctrine-bundle-3.2.3.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/doctrine/doctrine-bundle/3.2.3/doctrine-doctrine-bundle-3.2.3.zip",
                 "reference": "9670526ce9a8512c207da3ea4a8103127369f602",
                 "shasum": ""
             },
@@ -362,7 +362,7 @@
             "version": "4.0.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/doctrine/doctrine-migrations-bundle/4.0.0/doctrine-doctrine-migrations-bundle-4.0.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/doctrine/doctrine-migrations-bundle/4.0.0/doctrine-doctrine-migrations-bundle-4.0.0.zip",
                 "reference": "20505da78735744fb4a42a3bb9a416b345ad6f7c",
                 "shasum": ""
             },
@@ -434,7 +434,7 @@
             "version": "2.1.1",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/doctrine/event-manager/2.1.1/doctrine-event-manager-2.1.1.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/doctrine/event-manager/2.1.1/doctrine-event-manager-2.1.1.zip",
                 "reference": "dda33921b198841ca8dbad2eaa5d4d34769d18cf",
                 "shasum": ""
             },
@@ -505,7 +505,7 @@
             "version": "2.1.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/doctrine/inflector/2.1.0/doctrine-inflector-2.1.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/doctrine/inflector/2.1.0/doctrine-inflector-2.1.0.zip",
                 "reference": "6d6c96277ea252fc1304627204c3d5e6e15faa3b",
                 "shasum": ""
             },
@@ -575,7 +575,7 @@
             "version": "2.1.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/doctrine/instantiator/2.1.0/doctrine-instantiator-2.1.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/doctrine/instantiator/2.1.0/doctrine-instantiator-2.1.0.zip",
                 "reference": "23da848e1a2308728fe5fdddabf4be17ff9720c7",
                 "shasum": ""
             },
@@ -624,7 +624,7 @@
             "version": "3.0.1",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/doctrine/lexer/3.0.1/doctrine-lexer-3.0.1.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/doctrine/lexer/3.0.1/doctrine-lexer-3.0.1.zip",
                 "reference": "31ad66abc0fc9e1a1f2d9bc6a42668d2fbbcd6dd",
                 "shasum": ""
             },
@@ -681,7 +681,7 @@
             "version": "3.9.7",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/doctrine/migrations/3.9.7/doctrine-migrations-3.9.7.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/doctrine/migrations/3.9.7/doctrine-migrations-3.9.7.zip",
                 "reference": "96cb2a89b56c9efb0bac38e606dc0b0f13e650ec",
                 "shasum": ""
             },
@@ -764,7 +764,7 @@
             "version": "3.6.7",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/doctrine/orm/3.6.7/doctrine-orm-3.6.7.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/doctrine/orm/3.6.7/doctrine-orm-3.6.7.zip",
                 "reference": "bc217c0e19c3a9eadfa67697143b87c9ba01272c",
                 "shasum": ""
             },
@@ -846,7 +846,7 @@
             "version": "4.2.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/doctrine/persistence/4.2.0/doctrine-persistence-4.2.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/doctrine/persistence/4.2.0/doctrine-persistence-4.2.0.zip",
                 "reference": "49ab73e0d3e2ac8d1f5ecda3dd8acd5503781e8b",
                 "shasum": ""
             },
@@ -920,7 +920,7 @@
             "version": "1.5.4",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/doctrine/sql-formatter/1.5.4/doctrine-sql-formatter-1.5.4.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/doctrine/sql-formatter/1.5.4/doctrine-sql-formatter-1.5.4.zip",
                 "reference": "9563949f5cd3bd12a17d12fb980528bc141c5806",
                 "shasum": ""
             },
@@ -969,7 +969,7 @@
             "version": "4.0.4",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/egulias/email-validator/4.0.4/egulias-email-validator-4.0.4.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/egulias/email-validator/4.0.4/egulias-email-validator-4.0.4.zip",
                 "reference": "d42c8731f0624ad6bdc8d3e5e9a4524f68801cfa",
                 "shasum": ""
             },
@@ -1024,7 +1024,7 @@
             "version": "3.10.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/monolog/monolog/3.10.0/monolog-monolog-3.10.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/monolog/monolog/3.10.0/monolog-monolog-3.10.0.zip",
                 "reference": "b321dd6749f0bf7189444158a3ce785cc16d69b0",
                 "shasum": ""
             },
@@ -1111,7 +1111,7 @@
             "version": "1.13.4",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/myclabs/deep-copy/1.13.4/myclabs-deep-copy-1.13.4.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/myclabs/deep-copy/1.13.4/myclabs-deep-copy-1.13.4.zip",
                 "reference": "07d290f0c47959fd5eed98c95ee5602db07e0b6a",
                 "shasum": ""
             },
@@ -1159,7 +1159,7 @@
             "version": "v5.7.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/nikic/php-parser/v5.7.0/nikic-php-parser-v5.7.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/nikic/php-parser/v5.7.0/nikic-php-parser-v5.7.0.zip",
                 "reference": "dca41cd15c2ac9d055ad70dbfd011130757d1f82",
                 "shasum": ""
             },
@@ -1211,7 +1211,7 @@
             "version": "2.0.4",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/phar-io/manifest/2.0.4/phar-io-manifest-2.0.4.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/phar-io/manifest/2.0.4/phar-io-manifest-2.0.4.zip",
                 "reference": "54750ef60c58e43759730615a392c31c80e23176",
                 "shasum": ""
             },
@@ -1266,7 +1266,7 @@
             "version": "3.2.1",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/phar-io/version/3.2.1/phar-io-version-3.2.1.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/phar-io/version/3.2.1/phar-io-version-3.2.1.zip",
                 "reference": "4f7fd7836c6f332bb2933569e566a0d6c4cbed74",
                 "shasum": ""
             },
@@ -1311,7 +1311,7 @@
             "version": "2.2.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/phpdocumentor/reflection-common/2.2.0/phpdocumentor-reflection-common-2.2.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/phpdocumentor/reflection-common/2.2.0/phpdocumentor-reflection-common-2.2.0.zip",
                 "reference": "1d01c49d4ed62f25aa84a747ad35d5a16924662b",
                 "shasum": ""
             },
@@ -1358,7 +1358,7 @@
             "version": "6.0.3",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/phpdocumentor/reflection-docblock/6.0.3/phpdocumentor-reflection-docblock-6.0.3.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/phpdocumentor/reflection-docblock/6.0.3/phpdocumentor-reflection-docblock-6.0.3.zip",
                 "reference": "7bae67520aa9f5ecc506d646810bd40d9da54582",
                 "shasum": ""
             },
@@ -1417,7 +1417,7 @@
             "version": "2.0.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/phpdocumentor/type-resolver/2.0.0/phpdocumentor-type-resolver-2.0.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/phpdocumentor/type-resolver/2.0.0/phpdocumentor-type-resolver-2.0.0.zip",
                 "reference": "327a05bbee54120d4786a0dc67aad30226ad4cf9",
                 "shasum": ""
             },
@@ -1469,7 +1469,7 @@
             "version": "2.3.2",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/phpstan/phpdoc-parser/2.3.2/phpstan-phpdoc-parser-2.3.2.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/phpstan/phpdoc-parser/2.3.2/phpstan-phpdoc-parser-2.3.2.zip",
                 "reference": "a004701b11273a26cd7955a61d67a7f1e525a45a",
                 "shasum": ""
             },
@@ -1507,11 +1507,11 @@
         },
         {
             "name": "phpunit/php-code-coverage",
-            "version": "14.2.1",
+            "version": "14.2.2",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/phpunit/php-code-coverage/14.2.1/phpunit-php-code-coverage-14.2.1.zip",
-                "reference": "ed4f43a9a69d6be9f92d50397044ccb862bd8133",
+                "url": "https://mirrors.tencent.com/repository/composer/phpunit/php-code-coverage/14.2.2/phpunit-php-code-coverage-14.2.2.zip",
+                "reference": "10d7da3628a99289cdf4c662dd7f0d73f1baec83",
                 "shasum": ""
             },
             "require": {
@@ -1567,16 +1567,16 @@
             "support": {
                 "issues": "https://github.com/sebastianbergmann/php-code-coverage/issues",
                 "security": "https://github.com/sebastianbergmann/php-code-coverage/security/policy",
-                "source": "https://github.com/sebastianbergmann/php-code-coverage/tree/14.2.1"
+                "source": "https://github.com/sebastianbergmann/php-code-coverage/tree/14.2.2"
             },
-            "time": "2026-06-07T09:07:04+00:00"
+            "time": "2026-06-08T11:50:38+00:00"
         },
         {
             "name": "phpunit/php-file-iterator",
             "version": "7.0.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/phpunit/php-file-iterator/7.0.0/phpunit-php-file-iterator-7.0.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/phpunit/php-file-iterator/7.0.0/phpunit-php-file-iterator-7.0.0.zip",
                 "reference": "6e5aa1fb0a95b1703d83e721299ee18bb4e2de50",
                 "shasum": ""
             },
@@ -1625,7 +1625,7 @@
             "version": "7.0.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/phpunit/php-invoker/7.0.0/phpunit-php-invoker-7.0.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/phpunit/php-invoker/7.0.0/phpunit-php-invoker-7.0.0.zip",
                 "reference": "42e5c5cae0c65df12d1b1a3ab52bf3f50f244d88",
                 "shasum": ""
             },
@@ -1677,7 +1677,7 @@
             "version": "6.0.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/phpunit/php-text-template/6.0.0/phpunit-php-text-template-6.0.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/phpunit/php-text-template/6.0.0/phpunit-php-text-template-6.0.0.zip",
                 "reference": "a47af19f93f76aa3368303d752aa5272ca3299f4",
                 "shasum": ""
             },
@@ -1725,7 +1725,7 @@
             "version": "9.0.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/phpunit/php-timer/9.0.0/phpunit-php-timer-9.0.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/phpunit/php-timer/9.0.0/phpunit-php-timer-9.0.0.zip",
                 "reference": "a0e12065831f6ab0d83120dc61513eb8d9a966f6",
                 "shasum": ""
             },
@@ -1773,7 +1773,7 @@
             "version": "13.2.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/phpunit/phpunit/13.2.0/phpunit-phpunit-13.2.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/phpunit/phpunit/13.2.0/phpunit-phpunit-13.2.0.zip",
                 "reference": "3796ea973f1e7698f0d432c1c66662af9764fd9a",
                 "shasum": ""
             },
@@ -1853,7 +1853,7 @@
             "version": "3.0.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/psr/cache/3.0.0/psr-cache-3.0.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/psr/cache/3.0.0/psr-cache-3.0.0.zip",
                 "reference": "aa5030cfa5405eccfdcb1083ce040c2cb8d253bf",
                 "shasum": ""
             },
@@ -1896,7 +1896,7 @@
             "version": "1.0.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/psr/clock/1.0.0/psr-clock-1.0.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/psr/clock/1.0.0/psr-clock-1.0.0.zip",
                 "reference": "e41a24703d4560fd0acb709162f73b8adfc3aa0d",
                 "shasum": ""
             },
@@ -1938,7 +1938,7 @@
             "version": "2.0.2",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/psr/container/2.0.2/psr-container-2.0.2.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/psr/container/2.0.2/psr-container-2.0.2.zip",
                 "reference": "c71ecc56dfe541dbd90c5360474fbc405f8d5963",
                 "shasum": ""
             },
@@ -1985,7 +1985,7 @@
             "version": "1.0.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/psr/event-dispatcher/1.0.0/psr-event-dispatcher-1.0.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/psr/event-dispatcher/1.0.0/psr-event-dispatcher-1.0.0.zip",
                 "reference": "dbefd12671e8a14ec7f180cab83036ed26714bb0",
                 "shasum": ""
             },
@@ -2029,7 +2029,7 @@
             "version": "2.0.1",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/psr/link/2.0.1/psr-link-2.0.1.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/psr/link/2.0.1/psr-link-2.0.1.zip",
                 "reference": "84b159194ecfd7eaa472280213976e96415433f7",
                 "shasum": ""
             },
@@ -2079,7 +2079,7 @@
             "version": "3.0.2",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/psr/log/3.0.2/psr-log-3.0.2.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/psr/log/3.0.2/psr-log-3.0.2.zip",
                 "reference": "f16e1d5863e37f8d8c2a01719f5b34baa2b714d3",
                 "shasum": ""
             },
@@ -2123,7 +2123,7 @@
             "version": "5.0.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/sebastian/cli-parser/5.0.0/sebastian-cli-parser-5.0.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/sebastian/cli-parser/5.0.0/sebastian-cli-parser-5.0.0.zip",
                 "reference": "48a4654fa5e48c1c81214e9930048a572d4b23ca",
                 "shasum": ""
             },
@@ -2168,7 +2168,7 @@
             "version": "8.3.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/sebastian/comparator/8.3.0/sebastian-comparator-8.3.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/sebastian/comparator/8.3.0/sebastian-comparator-8.3.0.zip",
                 "reference": "c025fc7604afab3f195fab7cdaf72327331af241",
                 "shasum": ""
             },
@@ -2236,7 +2236,7 @@
             "version": "6.0.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/sebastian/complexity/6.0.0/sebastian-complexity-6.0.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/sebastian/complexity/6.0.0/sebastian-complexity-6.0.0.zip",
                 "reference": "c5651c795c98093480df79350cb050813fc7a2f3",
                 "shasum": ""
             },
@@ -2282,7 +2282,7 @@
             "version": "9.0.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/sebastian/diff/9.0.0/sebastian-diff-9.0.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/sebastian/diff/9.0.0/sebastian-diff-9.0.0.zip",
                 "reference": "a3fb6a298a265ff487a91bbea46e03cd01dbb226",
                 "shasum": ""
             },
@@ -2337,7 +2337,7 @@
             "version": "9.3.2",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/sebastian/environment/9.3.2/sebastian-environment-9.3.2.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/sebastian/environment/9.3.2/sebastian-environment-9.3.2.zip",
                 "reference": "6c9e487c9eb706a8d258102a1c0b0a3e53e86c2e",
                 "shasum": ""
             },
@@ -2389,7 +2389,7 @@
             "version": "8.1.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/sebastian/exporter/8.1.0/sebastian-exporter-8.1.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/sebastian/exporter/8.1.0/sebastian-exporter-8.1.0.zip",
                 "reference": "c0d29a945f8cf82f300a05e69874508e307ca4c6",
                 "shasum": ""
             },
@@ -2455,7 +2455,7 @@
             "version": "1.0.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/sebastian/file-filter/1.0.0/sebastian-file-filter-1.0.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/sebastian/file-filter/1.0.0/sebastian-file-filter-1.0.0.zip",
                 "reference": "33a26f394330f6faa7684bb9cc73afb7727aae93",
                 "shasum": ""
             },
@@ -2500,7 +2500,7 @@
             "version": "1.0.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/sebastian/git-state/1.0.0/sebastian-git-state-1.0.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/sebastian/git-state/1.0.0/sebastian-git-state-1.0.0.zip",
                 "reference": "792a952e0eba55b6960a48aeceb9f371aad1f76b",
                 "shasum": ""
             },
@@ -2545,7 +2545,7 @@
             "version": "9.0.1",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/sebastian/global-state/9.0.1/sebastian-global-state-9.0.1.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/sebastian/global-state/9.0.1/sebastian-global-state-9.0.1.zip",
                 "reference": "ba68ba79da690cf7eddefd3ce5b78b20b9ba9945",
                 "shasum": ""
             },
@@ -2595,7 +2595,7 @@
             "version": "5.0.1",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/sebastian/lines-of-code/5.0.1/sebastian-lines-of-code-5.0.1.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/sebastian/lines-of-code/5.0.1/sebastian-lines-of-code-5.0.1.zip",
                 "reference": "d2cff273a90c79b0eb590baa682d4b5c318bdbb7",
                 "shasum": ""
             },
@@ -2641,7 +2641,7 @@
             "version": "8.0.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/sebastian/object-enumerator/8.0.0/sebastian-object-enumerator-8.0.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/sebastian/object-enumerator/8.0.0/sebastian-object-enumerator-8.0.0.zip",
                 "reference": "b39ab125fd9a7434b0ecbc4202eebce11a98cfc5",
                 "shasum": ""
             },
@@ -2687,7 +2687,7 @@
             "version": "6.0.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/sebastian/object-reflector/6.0.0/sebastian-object-reflector-6.0.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/sebastian/object-reflector/6.0.0/sebastian-object-reflector-6.0.0.zip",
                 "reference": "3ca042c2c60b0eab094f8a1b6a7093f4d4c72200",
                 "shasum": ""
             },
@@ -2731,7 +2731,7 @@
             "version": "8.0.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/sebastian/recursion-context/8.0.0/sebastian-recursion-context-8.0.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/sebastian/recursion-context/8.0.0/sebastian-recursion-context-8.0.0.zip",
                 "reference": "74c5af21f6a5833e91767ca068c4d3dfec15317e",
                 "shasum": ""
             },
@@ -2783,7 +2783,7 @@
             "version": "7.0.1",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/sebastian/type/7.0.1/sebastian-type-7.0.1.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/sebastian/type/7.0.1/sebastian-type-7.0.1.zip",
                 "reference": "fee0309275847fefd7636167085e379c1dbf6990",
                 "shasum": ""
             },
@@ -2828,7 +2828,7 @@
             "version": "7.0.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/sebastian/version/7.0.0/sebastian-version-7.0.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/sebastian/version/7.0.0/sebastian-version-7.0.0.zip",
                 "reference": "ad37a5552c8e2b88572249fdc19b6da7792e021b",
                 "shasum": ""
             },
@@ -2870,7 +2870,7 @@
             "version": "1.0.5",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/staabm/side-effects-detector/1.0.5/staabm-side-effects-detector-1.0.5.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/staabm/side-effects-detector/1.0.5/staabm-side-effects-detector-1.0.5.zip",
                 "reference": "d8334211a140ce329c13726d4a715adbddd0a163",
                 "shasum": ""
             },
@@ -2910,7 +2910,7 @@
             "version": "v8.1.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/asset/v8.1.0/symfony-asset-v8.1.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/asset/v8.1.0/symfony-asset-v8.1.0.zip",
                 "reference": "4bd4d143b7e53f40d45877df52eb2b18282bdac4",
                 "shasum": ""
             },
@@ -2956,7 +2956,7 @@
             "version": "v8.1.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/asset-mapper/v8.1.0/symfony-asset-mapper-v8.1.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/asset-mapper/v8.1.0/symfony-asset-mapper-v8.1.0.zip",
                 "reference": "74b1b7b7019c728cb1f8672b502260e683b6374e",
                 "shasum": ""
             },
@@ -3013,7 +3013,7 @@
             "version": "v8.1.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/browser-kit/v8.1.0/symfony-browser-kit-v8.1.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/browser-kit/v8.1.0/symfony-browser-kit-v8.1.0.zip",
                 "reference": "74e18e582cdda0eca35f7c74e1e48e62f0ede853",
                 "shasum": ""
             },
@@ -3061,7 +3061,7 @@
             "version": "v8.1.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/cache/v8.1.0/symfony-cache-v8.1.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/cache/v8.1.0/symfony-cache-v8.1.0.zip",
                 "reference": "ba62e0ed9ea9bc26142844a891d4a3dfceb24aed",
                 "shasum": ""
             },
@@ -3136,7 +3136,7 @@
             "version": "v3.7.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/cache-contracts/v3.7.0/symfony-cache-contracts-v3.7.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/cache-contracts/v3.7.0/symfony-cache-contracts-v3.7.0.zip",
                 "reference": "225e8a254166bd3442e370c6f50145465db63831",
                 "shasum": ""
             },
@@ -3192,7 +3192,7 @@
             "version": "v8.1.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/clock/v8.1.0/symfony-clock-v8.1.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/clock/v8.1.0/symfony-clock-v8.1.0.zip",
                 "reference": "701ef4de9705d6c32292ebee5e8044094a09fbf6",
                 "shasum": ""
             },
@@ -3245,7 +3245,7 @@
             "version": "v8.1.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/config/v8.1.0/symfony-config-v8.1.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/config/v8.1.0/symfony-config-v8.1.0.zip",
                 "reference": "429783a0c649696f2058ea5ab5315f082dba6de9",
                 "shasum": ""
             },
@@ -3299,7 +3299,7 @@
             "version": "v8.1.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/console/v8.1.0/symfony-console-v8.1.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/console/v8.1.0/symfony-console-v8.1.0.zip",
                 "reference": "f5a856c6ecb56b3c21ed94a5b7bf940d857d110a",
                 "shasum": ""
             },
@@ -3375,7 +3375,7 @@
             "version": "v8.1.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/css-selector/v8.1.0/symfony-css-selector-v8.1.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/css-selector/v8.1.0/symfony-css-selector-v8.1.0.zip",
                 "reference": "dc0e2be45c9b5588c82414f02ac574b4b986abcd",
                 "shasum": ""
             },
@@ -3420,7 +3420,7 @@
             "version": "v8.1.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/debug-bundle/v8.1.0/symfony-debug-bundle-v8.1.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/debug-bundle/v8.1.0/symfony-debug-bundle-v8.1.0.zip",
                 "reference": "2da1f202b38f646dbee032529cfd8e727cd12cd1",
                 "shasum": ""
             },
@@ -3471,7 +3471,7 @@
             "version": "v8.1.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/dependency-injection/v8.1.0/symfony-dependency-injection-v8.1.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/dependency-injection/v8.1.0/symfony-dependency-injection-v8.1.0.zip",
                 "reference": "b6ba1f45127106885de4b77558c5ecca8feb1e1b",
                 "shasum": ""
             },
@@ -3528,7 +3528,7 @@
             "version": "v3.7.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/deprecation-contracts/v3.7.0/symfony-deprecation-contracts-v3.7.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/deprecation-contracts/v3.7.0/symfony-deprecation-contracts-v3.7.0.zip",
                 "reference": "50f59d1f3ca46d41ac911f97a78626b6756af35b",
                 "shasum": ""
             },
@@ -3575,7 +3575,7 @@
             "version": "v8.1.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/doctrine-bridge/v8.1.0/symfony-doctrine-bridge-v8.1.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/doctrine-bridge/v8.1.0/symfony-doctrine-bridge-v8.1.0.zip",
                 "reference": "80daf848dd39d9ff5a0f39aa6f2bf5448aa662c5",
                 "shasum": ""
             },
@@ -3655,7 +3655,7 @@
             "version": "v8.1.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/doctrine-messenger/v8.1.0/symfony-doctrine-messenger-v8.1.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/doctrine-messenger/v8.1.0/symfony-doctrine-messenger-v8.1.0.zip",
                 "reference": "cafeac0dccfd4e971c9a5c646652d1037de469f8",
                 "shasum": ""
             },
@@ -3709,7 +3709,7 @@
             "version": "v8.1.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/dom-crawler/v8.1.0/symfony-dom-crawler-v8.1.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/dom-crawler/v8.1.0/symfony-dom-crawler-v8.1.0.zip",
                 "reference": "77ca351474ea018daba5f2e473cbf1b9b8e72ac6",
                 "shasum": ""
             },
@@ -3755,7 +3755,7 @@
             "version": "v8.1.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/dotenv/v8.1.0/symfony-dotenv-v8.1.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/dotenv/v8.1.0/symfony-dotenv-v8.1.0.zip",
                 "reference": "7ed4e3a11e3c98235c70ded047d7ddf9e6ae854c",
                 "shasum": ""
             },
@@ -3805,7 +3805,7 @@
             "version": "v8.1.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/error-handler/v8.1.0/symfony-error-handler-v8.1.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/error-handler/v8.1.0/symfony-error-handler-v8.1.0.zip",
                 "reference": "d8aeb1abd3fef84795567850d3a567bdb5945ee5",
                 "shasum": ""
             },
@@ -3862,7 +3862,7 @@
             "version": "v8.1.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/event-dispatcher/v8.1.0/symfony-event-dispatcher-v8.1.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/event-dispatcher/v8.1.0/symfony-event-dispatcher-v8.1.0.zip",
                 "reference": "f249ae3f680958b6f1f9dd76e5747cf0695b4102",
                 "shasum": ""
             },
@@ -3924,7 +3924,7 @@
             "version": "v3.7.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/event-dispatcher-contracts/v3.7.0/symfony-event-dispatcher-contracts-v3.7.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/event-dispatcher-contracts/v3.7.0/symfony-event-dispatcher-contracts-v3.7.0.zip",
                 "reference": "ccba7060602b7fed0b03c85bf025257f76d9ef32",
                 "shasum": ""
             },
@@ -3980,7 +3980,7 @@
             "version": "v8.1.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/expression-language/v8.1.0/symfony-expression-language-v8.1.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/expression-language/v8.1.0/symfony-expression-language-v8.1.0.zip",
                 "reference": "67f31731d5b316d0183c565933017d5d3331d609",
                 "shasum": ""
             },
@@ -4023,7 +4023,7 @@
             "version": "v8.1.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/filesystem/v8.1.0/symfony-filesystem-v8.1.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/filesystem/v8.1.0/symfony-filesystem-v8.1.0.zip",
                 "reference": "99aec13b82b4967ec5088222c4a3ecca955949c2",
                 "shasum": ""
             },
@@ -4070,7 +4070,7 @@
             "version": "v8.1.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/finder/v8.1.0/symfony-finder-v8.1.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/finder/v8.1.0/symfony-finder-v8.1.0.zip",
                 "reference": "58d2e767a66052c1487356f953445634a8194c64",
                 "shasum": ""
             },
@@ -4114,7 +4114,7 @@
             "version": "v2.11.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/flex/v2.11.0/symfony-flex-v2.11.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/flex/v2.11.0/symfony-flex-v2.11.0.zip",
                 "reference": "4a6d98eea3ebc7f68d82810cb682eedca2649e99",
                 "shasum": ""
             },
@@ -4163,7 +4163,7 @@
             "version": "v8.1.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/form/v8.1.0/symfony-form-v8.1.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/form/v8.1.0/symfony-form-v8.1.0.zip",
                 "reference": "82f3b7834a1fa05ea3ea5dc944a15cd350ce60a8",
                 "shasum": ""
             },
@@ -4236,7 +4236,7 @@
             "version": "v8.1.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/framework-bundle/v8.1.0/symfony-framework-bundle-v8.1.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/framework-bundle/v8.1.0/symfony-framework-bundle-v8.1.0.zip",
                 "reference": "6a0953f4fd8b51db6136c2628af99b7193e63256",
                 "shasum": ""
             },
@@ -4355,7 +4355,7 @@
             "version": "v8.1.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/http-client/v8.1.0/symfony-http-client-v8.1.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/http-client/v8.1.0/symfony-http-client-v8.1.0.zip",
                 "reference": "68a48e4c31f63fcd1bdff997a85a09e55efe8cdb",
                 "shasum": ""
             },
@@ -4428,7 +4428,7 @@
             "version": "v3.7.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/http-client-contracts/v3.7.0/symfony-http-client-contracts-v3.7.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/http-client-contracts/v3.7.0/symfony-http-client-contracts-v3.7.0.zip",
                 "reference": "4a2d00c37651c0bdc2b9e1c773487a8bf4edb12d",
                 "shasum": ""
             },
@@ -4486,7 +4486,7 @@
             "version": "v8.1.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/http-foundation/v8.1.0/symfony-http-foundation-v8.1.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/http-foundation/v8.1.0/symfony-http-foundation-v8.1.0.zip",
                 "reference": "af11474600f06718086c2cda4fa6fa8d0a672e7e",
                 "shasum": ""
             },
@@ -4543,7 +4543,7 @@
             "version": "v8.1.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/http-kernel/v8.1.0/symfony-http-kernel-v8.1.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/http-kernel/v8.1.0/symfony-http-kernel-v8.1.0.zip",
                 "reference": "cefeb37c82eed3e0c42fa25ba64cd3a908d90f39",
                 "shasum": ""
             },
@@ -4628,7 +4628,7 @@
             "version": "v8.1.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/intl/v8.1.0/symfony-intl-v8.1.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/intl/v8.1.0/symfony-intl-v8.1.0.zip",
                 "reference": "7822dffb3e2128501a1ac781db5d8217fc9caac1",
                 "shasum": ""
             },
@@ -4693,7 +4693,7 @@
             "version": "v8.1.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/mailer/v8.1.0/symfony-mailer-v8.1.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/mailer/v8.1.0/symfony-mailer-v8.1.0.zip",
                 "reference": "9418d772df3a03a142e3bc06f602adb2b8724877",
                 "shasum": ""
             },
@@ -4749,7 +4749,7 @@
             "version": "v1.67.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/maker-bundle/v1.67.0/symfony-maker-bundle-v1.67.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/maker-bundle/v1.67.0/symfony-maker-bundle-v1.67.0.zip",
                 "reference": "6ce8b313845f16bcf385ee3cb31d8b24e30d5516",
                 "shasum": ""
             },
@@ -4824,7 +4824,7 @@
             "version": "v8.1.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/messenger/v8.1.0/symfony-messenger-v8.1.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/messenger/v8.1.0/symfony-messenger-v8.1.0.zip",
                 "reference": "c095398338a8e6f5ae6579ebb2092b7a16b7df72",
                 "shasum": ""
             },
@@ -4892,7 +4892,7 @@
             "version": "v8.1.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/mime/v8.1.0/symfony-mime-v8.1.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/mime/v8.1.0/symfony-mime-v8.1.0.zip",
                 "reference": "b164ae7e3f7915aacfe9ee155f2f358502440664",
                 "shasum": ""
             },
@@ -4954,7 +4954,7 @@
             "version": "v8.1.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/monolog-bridge/v8.1.0/symfony-monolog-bridge-v8.1.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/monolog-bridge/v8.1.0/symfony-monolog-bridge-v8.1.0.zip",
                 "reference": "38563fac41ede8521e5e3dc139a4f2b097471c8c",
                 "shasum": ""
             },
@@ -5007,7 +5007,7 @@
             "version": "v4.0.2",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/monolog-bundle/v4.0.2/symfony-monolog-bundle-v4.0.2.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/monolog-bundle/v4.0.2/symfony-monolog-bundle-v4.0.2.zip",
                 "reference": "c012c6aba13129eb02aa7dd61e66e720911d8598",
                 "shasum": ""
             },
@@ -5062,7 +5062,7 @@
             "version": "v8.1.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/notifier/v8.1.0/symfony-notifier-v8.1.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/notifier/v8.1.0/symfony-notifier-v8.1.0.zip",
                 "reference": "31eda67c366ab1c5759baa026eea862a764991b7",
                 "shasum": ""
             },
@@ -5120,7 +5120,7 @@
             "version": "v8.1.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/options-resolver/v8.1.0/symfony-options-resolver-v8.1.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/options-resolver/v8.1.0/symfony-options-resolver-v8.1.0.zip",
                 "reference": "88f9c561f678a02d54b897014049fa839e33ff82",
                 "shasum": ""
             },
@@ -5167,7 +5167,7 @@
             "version": "v8.1.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/password-hasher/v8.1.0/symfony-password-hasher-v8.1.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/password-hasher/v8.1.0/symfony-password-hasher-v8.1.0.zip",
                 "reference": "6934d16beaa4677f2c4584229fff1b51099dd7af",
                 "shasum": ""
             },
@@ -5216,7 +5216,7 @@
             "version": "v1.37.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/polyfill-deepclone/v1.37.0/symfony-polyfill-deepclone-v1.37.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/polyfill-deepclone/v1.37.0/symfony-polyfill-deepclone-v1.37.0.zip",
                 "reference": "2ca9e9e75ead5174f2b44613a646bdc9338b8eb4",
                 "shasum": ""
             },
@@ -5279,7 +5279,7 @@
             "version": "v1.38.1",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/polyfill-intl-grapheme/v1.38.1/symfony-polyfill-intl-grapheme-v1.38.1.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/polyfill-intl-grapheme/v1.38.1/symfony-polyfill-intl-grapheme-v1.38.1.zip",
                 "reference": "e9247d281d694a5120554d9afaf54e070e88a603",
                 "shasum": ""
             },
@@ -5337,7 +5337,7 @@
             "version": "v1.38.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/polyfill-intl-icu/v1.38.0/symfony-polyfill-intl-icu-v1.38.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/polyfill-intl-icu/v1.38.0/symfony-polyfill-intl-icu-v1.38.0.zip",
                 "reference": "445c90e341fccda10311019cf82ff73bb7343945",
                 "shasum": ""
             },
@@ -5401,7 +5401,7 @@
             "version": "v1.38.1",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/polyfill-intl-idn/v1.38.1/symfony-polyfill-intl-idn-v1.38.1.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/polyfill-intl-idn/v1.38.1/symfony-polyfill-intl-idn-v1.38.1.zip",
                 "reference": "dc21118016c039a66235cf93d96b435ffb282412",
                 "shasum": ""
             },
@@ -5464,7 +5464,7 @@
             "version": "v1.38.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/polyfill-intl-normalizer/v1.38.0/symfony-polyfill-intl-normalizer-v1.38.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/polyfill-intl-normalizer/v1.38.0/symfony-polyfill-intl-normalizer-v1.38.0.zip",
                 "reference": "2d446c214bdbe5b71bde5011b060a05fece3ae6b",
                 "shasum": ""
             },
@@ -5525,7 +5525,7 @@
             "version": "v1.38.1",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/polyfill-mbstring/v1.38.1/symfony-polyfill-mbstring-v1.38.1.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/polyfill-mbstring/v1.38.1/symfony-polyfill-mbstring-v1.38.1.zip",
                 "reference": "14c5439eec4ccff081ac14eca2dc57feb2a66d92",
                 "shasum": ""
             },
@@ -5586,7 +5586,7 @@
             "version": "v1.38.1",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/polyfill-php85/v1.38.1/symfony-polyfill-php85-v1.38.1.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/polyfill-php85/v1.38.1/symfony-polyfill-php85-v1.38.1.zip",
                 "reference": "ba2ba04f3352cfa2dcbbcb90aee13ed967f505b1",
                 "shasum": ""
             },
@@ -5642,7 +5642,7 @@
             "version": "v8.1.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/process/v8.1.0/symfony-process-v8.1.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/process/v8.1.0/symfony-process-v8.1.0.zip",
                 "reference": "c4a9e58f235a6bf7f97ffbfedae2687353ac79e5",
                 "shasum": ""
             },
@@ -5683,7 +5683,7 @@
             "version": "v8.1.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/property-access/v8.1.0/symfony-property-access-v8.1.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/property-access/v8.1.0/symfony-property-access-v8.1.0.zip",
                 "reference": "9261ef060f26cc7b728f67f141ba19b98a6209a9",
                 "shasum": ""
             },
@@ -5740,7 +5740,7 @@
             "version": "v8.1.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/property-info/v8.1.0/symfony-property-info-v8.1.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/property-info/v8.1.0/symfony-property-info-v8.1.0.zip",
                 "reference": "4721e8c56d0cd2378e0ef9a9899f810008b859f7",
                 "shasum": ""
             },
@@ -5802,7 +5802,7 @@
             "version": "v8.1.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/routing/v8.1.0/symfony-routing-v8.1.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/routing/v8.1.0/symfony-routing-v8.1.0.zip",
                 "reference": "fe0bfec72c8a806109fb9c3a5f2b898fe0c76eb3",
                 "shasum": ""
             },
@@ -5858,7 +5858,7 @@
             "version": "v8.1.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/runtime/v8.1.0/symfony-runtime-v8.1.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/runtime/v8.1.0/symfony-runtime-v8.1.0.zip",
                 "reference": "b7ea1abe04561e814b3134db0f56c287cedb35cc",
                 "shasum": ""
             },
@@ -5918,7 +5918,7 @@
             "version": "v8.1.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/security-bundle/v8.1.0/symfony-security-bundle-v8.1.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/security-bundle/v8.1.0/symfony-security-bundle-v8.1.0.zip",
                 "reference": "0489a6247f729652db9b9ff408f69ac3bee3589e",
                 "shasum": ""
             },
@@ -5995,7 +5995,7 @@
             "version": "v8.1.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/security-core/v8.1.0/symfony-security-core-v8.1.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/security-core/v8.1.0/symfony-security-core-v8.1.0.zip",
                 "reference": "a8239abe61dafdd0c01c0b4019138b2855717f97",
                 "shasum": ""
             },
@@ -6054,7 +6054,7 @@
             "version": "v8.1.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/security-csrf/v8.1.0/symfony-security-csrf-v8.1.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/security-csrf/v8.1.0/symfony-security-csrf-v8.1.0.zip",
                 "reference": "c865a8ee0d30b14545d7e5349b8e443f4fa9dc3f",
                 "shasum": ""
             },
@@ -6102,7 +6102,7 @@
             "version": "v8.1.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/security-http/v8.1.0/symfony-security-http-v8.1.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/security-http/v8.1.0/symfony-security-http-v8.1.0.zip",
                 "reference": "e0e6c7b9e80eec37248b92359cbd6938c7086f4b",
                 "shasum": ""
             },
@@ -6166,7 +6166,7 @@
             "version": "v8.1.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/serializer/v8.1.0/symfony-serializer-v8.1.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/serializer/v8.1.0/symfony-serializer-v8.1.0.zip",
                 "reference": "d101886195c5f772cf7033641fe9c40c3e3969e1",
                 "shasum": ""
             },
@@ -6241,7 +6241,7 @@
             "version": "v3.7.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/service-contracts/v3.7.0/symfony-service-contracts-v3.7.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/service-contracts/v3.7.0/symfony-service-contracts-v3.7.0.zip",
                 "reference": "d25d82433a80eba6aa0e6c24b61d7370d99e444a",
                 "shasum": ""
             },
@@ -6304,7 +6304,7 @@
             "version": "v3.1.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/stimulus-bundle/v3.1.0/symfony-stimulus-bundle-v3.1.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/stimulus-bundle/v3.1.0/symfony-stimulus-bundle-v3.1.0.zip",
                 "reference": "9dc58d7cbb77356642c63434033e64d00b6c6946",
                 "shasum": ""
             },
@@ -6356,7 +6356,7 @@
             "version": "v8.1.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/stopwatch/v8.1.0/symfony-stopwatch-v8.1.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/stopwatch/v8.1.0/symfony-stopwatch-v8.1.0.zip",
                 "reference": "21c07b026905d596e8379caeb115d87aa479499d",
                 "shasum": ""
             },
@@ -6398,7 +6398,7 @@
             "version": "v8.1.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/string/v8.1.0/symfony-string-v8.1.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/string/v8.1.0/symfony-string-v8.1.0.zip",
                 "reference": "afd5944f4005862d961efb85c8bbd5c523c4e3c9",
                 "shasum": ""
             },
@@ -6464,7 +6464,7 @@
             "version": "v8.1.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/translation/v8.1.0/symfony-translation-v8.1.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/translation/v8.1.0/symfony-translation-v8.1.0.zip",
                 "reference": "b2bd012ca28c4acae830ee1206a5b6e35dd99693",
                 "shasum": ""
             },
@@ -6533,7 +6533,7 @@
             "version": "v3.7.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/translation-contracts/v3.7.0/symfony-translation-contracts-v3.7.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/translation-contracts/v3.7.0/symfony-translation-contracts-v3.7.0.zip",
                 "reference": "0ab302977a952b42fd51475c4ebac81f8da0a95d",
                 "shasum": ""
             },
@@ -6591,7 +6591,7 @@
             "version": "v8.1.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/twig-bridge/v8.1.0/symfony-twig-bridge-v8.1.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/twig-bridge/v8.1.0/symfony-twig-bridge-v8.1.0.zip",
                 "reference": "25bb8c01edaab85e13142f6010df09b990388343",
                 "shasum": ""
             },
@@ -6675,7 +6675,7 @@
             "version": "v8.1.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/twig-bundle/v8.1.0/symfony-twig-bundle-v8.1.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/twig-bundle/v8.1.0/symfony-twig-bundle-v8.1.0.zip",
                 "reference": "b7f4a471a07b8b52174d153e4db12f46954192ed",
                 "shasum": ""
             },
@@ -6735,7 +6735,7 @@
             "version": "v8.1.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/type-info/v8.1.0/symfony-type-info-v8.1.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/type-info/v8.1.0/symfony-type-info-v8.1.0.zip",
                 "reference": "9f24df8a79781b9b9f030fea7dfd2f3bd1e7e7e7",
                 "shasum": ""
             },
@@ -6793,7 +6793,7 @@
             "version": "v3.1.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/ux-turbo/v3.1.0/symfony-ux-turbo-v3.1.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/ux-turbo/v3.1.0/symfony-ux-turbo-v3.1.0.zip",
                 "reference": "50faf143c13154dd928cfedb96f951bbecad4c73",
                 "shasum": ""
             },
@@ -6869,7 +6869,7 @@
             "version": "v8.1.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/validator/v8.1.0/symfony-validator-v8.1.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/validator/v8.1.0/symfony-validator-v8.1.0.zip",
                 "reference": "b122b2e384fa84166213ce98b887f01a3eea8d94",
                 "shasum": ""
             },
@@ -6942,7 +6942,7 @@
             "version": "v8.1.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/var-dumper/v8.1.0/symfony-var-dumper-v8.1.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/var-dumper/v8.1.0/symfony-var-dumper-v8.1.0.zip",
                 "reference": "c2c4df1d21477cc21c9f6dc1b14d07c3abc4963e",
                 "shasum": ""
             },
@@ -7005,7 +7005,7 @@
             "version": "v8.1.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/var-exporter/v8.1.0/symfony-var-exporter-v8.1.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/var-exporter/v8.1.0/symfony-var-exporter-v8.1.0.zip",
                 "reference": "2dd18582c5f6c024db9fc0ff9c76d873af726f34",
                 "shasum": ""
             },
@@ -7064,7 +7064,7 @@
             "version": "v8.1.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/web-link/v8.1.0/symfony-web-link-v8.1.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/web-link/v8.1.0/symfony-web-link-v8.1.0.zip",
                 "reference": "87ca04297acf837a1de25d3f6c31b9551235dcbd",
                 "shasum": ""
             },
@@ -7124,7 +7124,7 @@
             "version": "v8.1.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/web-profiler-bundle/v8.1.0/symfony-web-profiler-bundle-v8.1.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/web-profiler-bundle/v8.1.0/symfony-web-profiler-bundle-v8.1.0.zip",
                 "reference": "f8ccea08797a511b85a698b0da40e1b9e6461086",
                 "shasum": ""
             },
@@ -7185,7 +7185,7 @@
             "version": "v8.1.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/symfony/yaml/v8.1.0/symfony-yaml-v8.1.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/yaml/v8.1.0/symfony-yaml-v8.1.0.zip",
                 "reference": "efb42bd2c6f4f3ccfd4683583449938b5fc146b0",
                 "shasum": ""
             },
@@ -7237,7 +7237,7 @@
             "version": "2.0.1",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/theseer/tokenizer/2.0.1/theseer-tokenizer-2.0.1.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/theseer/tokenizer/2.0.1/theseer-tokenizer-2.0.1.zip",
                 "reference": "7989e43bf381af0eac72e4f0ca5bcbfa81658be4",
                 "shasum": ""
             },
@@ -7275,7 +7275,7 @@
             "version": "v3.24.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/twig/extra-bundle/v3.24.0/twig-extra-bundle-v3.24.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/twig/extra-bundle/v3.24.0/twig-extra-bundle-v3.24.0.zip",
                 "reference": "6a621fcb1f28aa9ea7b34a99047ae0cdf5b834c9",
                 "shasum": ""
             },
@@ -7333,7 +7333,7 @@
             "version": "v3.27.1",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/twig/twig/v3.27.1/twig-twig-v3.27.1.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/twig/twig/v3.27.1/twig-twig-v3.27.1.zip",
                 "reference": "ae2071bffb38f04847fc0864d730c94b9cb8ab74",
                 "shasum": ""
             },
@@ -7397,7 +7397,7 @@
             "version": "2.4.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.cloud.tencent.com/repository/composer/webmozart/assert/2.4.0/webmozart-assert-2.4.0.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/webmozart/assert/2.4.0/webmozart-assert-2.4.0.zip",
                 "reference": "9007ea6f45ecf352a9422b36644e4bfc039b9155",
                 "shasum": ""
             },
@@ -7465,5 +7465,5 @@
         "ext-iconv": "*"
     },
     "platform-dev": [],
-    "plugin-api-version": "2.9.0"
+    "plugin-api-version": "2.3.0"
 }
