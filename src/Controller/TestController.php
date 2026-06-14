@@ -8,7 +8,7 @@ use Symfony\Component\HttpFoundation\Response;
 use Symfony\Component\Routing\Attribute\Route;
 
 
-class LuckyController extends AbstractController
+class TestController extends AbstractController
 {
     // #[Route('/lucky/number/{max}', name: 'app_lucky_number')]
     public function number(int $max): Response

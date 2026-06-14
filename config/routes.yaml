@@ -11,17 +11,111 @@ controllers:
     resource: routing.controllers
 
 # 显式路由定义
-admin_list:
-    path: /list
+api_admin_login:
+    path: /api/admin/login
     controller: App\Controller\AdminController::index
-    methods: [ GET,POST ]
-    defaults:
-        _middleware: [ 'App\Middleware\AdminMiddleware' ]
-
-app_lucky_number:
-    path: /lucky/number/{max}
-    controller: App\Controller\LuckyController::number
-    methods: [ GET ]
+    methods: [ POST ]
     requirements:
         max: '\d+'
+#    defaults:
+#        _middleware: [ 'App\Middleware\AdminMiddleware' ]
 
+api_admin_uploadPic:
+    path: /api/admin/uploadPic
+    controller: App\Controller\IndexController::uploadPic
+    methods: [ POST ]
+
+api_admin_uploadFile:
+    path: /api/admin/uploadFile
+    controller: App\Controller\IndexController::uploadFile
+    methods: [ POST ]
+
+api_admin_getMenu:
+    path: /api/admin/getMenu
+    controller: App\Controller\IndexController::getMenu
+    methods: [ POST ]
+
+api_admin_getInfo:
+    path: /api/admin/getInfo
+    controller: App\Controller\IndexController::getInfo
+    methods: [ POST ]
+
+api_admin_logout:
+    path: /api/admin/logout
+    controller: App\Controller\IndexController::logout
+    methods: [ POST ]
+
+api_admin_getVersion:
+    path: /api/admin/getVersion
+    controller: App\Controller\IndexController::getVersion
+    methods: [ POST ]
+
+api_admin_changePwd:
+    path: /api/admin/changePwd
+    controller: App\Controller\IndexController::changePwd
+    methods: [ POST ]
+
+api_admin_getGroupTree:
+    path: /api/admin/getGroupTree
+    controller: App\Controller\IndexController::getGroupTree
+    methods: [ POST ]
+
+api_admin_getMenuTree:
+    path: /api/admin/getMenuTree
+    controller: App\Controller\IndexController::getMenuTree
+    methods: [ POST ]
+
+api_admin_getDownloadCateTree:
+    path: /api/admin/getDownloadCateTree
+    controller: App\Controller\IndexController::getDownloadCateTree
+    methods: [ POST ]
+
+api_admin_getNewsCateTree:
+    path: /api/admin/getNewsCateTree
+    controller: App\Controller\IndexController::getNewsCateTree
+    methods: [ POST ]
+
+api_admin_getProductCateTree:
+    path: /api/admin/getProductCateTree
+    controller: App\Controller\IndexController::getProductCateTree
+    methods: [ POST ]
+
+api_admin_getVideoCateTree:
+    path: /api/admin/getVideoCateTree
+    controller: App\Controller\IndexController::getVideoCateTree
+    methods: [ POST ]
+
+api_admin_getBannerCateTree:
+    path: /api/admin/getBannerCateTree
+    controller: App\Controller\IndexController::getBannerCateTree
+    methods: [ POST ]
+
+api_admin_admin_getList:
+    path: /api/admin/admin/getList
+    controller: App\Controller\AdminController::getList
+    methods: [ POST ]
+
+api_admin_admin_getAll:
+    path: /api/admin/admin/getAll
+    controller: App\Controller\AdminController::getAll
+    methods: [ POST ]
+
+api_admin_admin_getOne:
+    path: /api/admin/admin/getOne
+    controller: App\Controller\AdminController::getOne
+    methods: [ POST ]
+
+api_admin_admin_add:
+    path: /api/admin/admin/add
+    controller: App\Controller\AdminController::add
+    methods: [ POST ]
+
+api_admin_admin_save:
+    path: /api/admin/admin/save
+    controller: App\Controller\AdminController::save
+    methods: [ POST ]
+
+api_admin_admin_delete:
+    path: /api/admin/admin/delete
+    controller: App\Controller\AdminController::delete
+    methods: [ POST ]
