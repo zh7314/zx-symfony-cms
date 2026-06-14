@@ -11,7 +11,7 @@ use Symfony\Component\Routing\Attribute\Route;
 
 class AdminController extends AbstractController
 {
-    #[Route('/list', name: 'admin_list')]
+    // #[Route('/list', name: 'admin_list')]
     public function index(AdminRepository $repo): Response
     {
         // ========== 各种查询示例 ==========

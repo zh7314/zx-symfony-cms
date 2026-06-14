@@ -9,7 +9,6 @@ use Doctrine\ORM\Mapping as ORM;
 
 #[ORM\Entity(repositoryClass: AdminRepository::class)]
 #[ORM\Table(name: 'admin', options: ['comment' => '管理员表'])]
-//class Admin implements \JsonSerializable
 class Admin
 {
     #[ORM\Id]

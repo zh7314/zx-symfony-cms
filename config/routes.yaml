@@ -9,3 +9,17 @@
 
 controllers:
     resource: routing.controllers
+
+# 显式路由定义
+admin_list:
+    path: /list
+    controller: App\Controller\AdminController::index
+    methods: [ GET,POST ]
+
+app_lucky_number:
+    path: /lucky/number/{max}
+    controller: App\Controller\LuckyController::number
+    methods: [ GET ]
+    requirements:
+        max: '\d+'
+
