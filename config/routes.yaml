@@ -10,7 +10,7 @@
 controllers:
     resource: routing.controllers
 
-# 显式路由定义
+# 显式路由定义 和 注解都市同样可以一起使用
 api_admin_login:
     path: /api/admin/login
     controller: App\Controller\AdminController::index
