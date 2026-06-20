@@ -2,18 +2,24 @@
 
 namespace App\Service;
 
-
+use App\Repository\AdminRepository;
 use App\Service\CommonService;
 use App\Util\GlobalCode;
 use App\Util\RedisCode;
+use Doctrine\ORM\EntityManagerInterface;
 use Exception;
-
 
 class LoginService
 {
+    public function __construct(
+        protected AdminRepository        $adminRepo,
+        protected EntityManagerInterface $em
+    )
+    {
+    }
 
     //密码两次md5加密
-    public static function login(string $name = '', string $password = '', string $code = '', string $captchaKey = '')
+    public function login(string $name = '', string $password = '', string $code = '', string $captchaKey = '')
     {
 //        $request_ip = request()->ip() == '127.0.0.1' ? request()->header('x-real-ip', '127.0.0.1') : request()->ip();
 //        $key = 'admin_login:' . sha1(request()->getHost() . '|' . $request_ip);
@@ -31,7 +37,8 @@ class LoginService
             throw new Exception('密码不能为空');
         }
 
-        $admin = Admin::where('name', $name)->first();
+        $admin = $this->adminRepo->findOneBy(['name' => $name]);
+
         if (empty($admin)) {
             throw new Exception('登录名不存在');
         }
@@ -43,18 +50,20 @@ class LoginService
 
         $admin->token_time = date('Y-m-d H:i:s', time());
         $admin->token = $token;
-        $res = $admin->save();
-        if (empty($res)) {
-            throw new Exception('更新token失败');
-        }
+        // 标记实体
+        $this->em->persist($admin);
+        // 执行SQL，但不会提交事务，由外层Controller统一控制
+        $this->em->flush();
+
         $data = [];
 
         $data['token'] = $token;
         $data['userInfo']['dashboard'] = '';
         $data['userInfo']['role'][] = ["SA", "admin", "Auditor"];
         $data['userInfo']['userId'] = $admin->id;
-        $data['userInfo']['avatar'] = URL::to($admin->avatar);
-        $data['userInfo']['userName'] = $admin->real_name;
+//        $data['userInfo']['avatar'] = URL::to($admin->avatar);
+        $data['userInfo']['avatar'] = $admin->avatar;
+        $data['userInfo']['userName'] = $admin->realName;
         $data['tokenTime'] = GlobalCode::TOKEN_TIME;
         $data['tokenKey'] = GlobalCode::API_TOKEN;
 

@@ -5,30 +5,55 @@ namespace App\Util;
 use App\Util\GlobalCode;
 use App\Util\GlobalMsg;
 use Throwable;
+use Symfony\Component\HttpFoundation\JsonResponse;
+use Symfony\Component\HttpFoundation\RequestStack;
+
 
 trait ResponseTrait
 {
-    public function success(mixed $data = '', string $msg = GlobalMsg::SUCCESS)
+    protected RequestStack $requestStack;
+
+    /**
+     * 成功返回
+     */
+    public function success(mixed $data = '', string $msg = GlobalMsg::SUCCESS): JsonResponse
     {
-        return response()->json([GlobalCode::CODE => GlobalCode::SUCCESS, GlobalCode::MSG => $msg, GlobalCode::DATA => $data]);
+        return new JsonResponse([
+            GlobalCode::CODE => GlobalCode::SUCCESS,
+            GlobalCode::MSG => $msg,
+            GlobalCode::DATA => $data
+        ]);
     }
 
-    public function fail(Throwable $e, $status = 200, array $headers = [])
+    /**
+     * 通用失败返回
+     */
+    public function fail(Throwable $e, int $status = 200, array $headers = []): JsonResponse
     {
-        if (request()->debug == env('DEBUG', GlobalCode::DEBUG) || env('DEBUG') == GlobalCode::DEBUG) {
-            return response()->json([GlobalCode::CODE => GlobalCode::FAIL, GlobalCode::MSG => $e->getMessage(), GlobalCode::DATA => $e->getTraceAsString()], $status, $headers);
-        } else {
-            return response()->json([GlobalCode::CODE => GlobalCode::FAIL, GlobalCode::MSG => $e->getMessage(), GlobalCode::DATA => $e->getMessage()], $status, $headers);
-        }
+        $debug = $this->getParameter('kernel.debug');
+        $msg = $e->getMessage();
+        $dumpData = $debug ? $e->getTraceAsString() : $msg;
+
+        return new JsonResponse([
+            GlobalCode::CODE => GlobalCode::FAIL,
+            GlobalCode::MSG => $msg,
+            GlobalCode::DATA => $dumpData
+        ], $status, $headers);
     }
 
-    public function grant(Throwable $e)
+    /**
+     * 权限不足返回
+     */
+    public function grant(Throwable $e): JsonResponse
     {
-        if (request()->debug == env('DEBUG', GlobalCode::DEBUG) || env('DEBUG') == GlobalCode::DEBUG) {
-            return response()->json([GlobalCode::CODE => GlobalCode::GRANT, GlobalCode::MSG => $e->getMessage(), GlobalCode::DATA => $e->getTraceAsString()]);
-        } else {
-            return response()->json([GlobalCode::CODE => GlobalCode::GRANT, GlobalCode::MSG => $e->getMessage(), GlobalCode::DATA => $e->getMessage()]);
-        }
-    }
+        $debug = $this->getParameter('kernel.debug');
+        $msg = $e->getMessage();
+        $dumpData = $debug ? $e->getTraceAsString() : $msg;
 
+        return new JsonResponse([
+            GlobalCode::CODE => GlobalCode::GRANT,
+            GlobalCode::MSG => $msg,
+            GlobalCode::DATA => $dumpData
+        ]);
+    }
 }

@@ -1,18 +1,29 @@
 <?php
 
-namespace App\Controller;
+namespace App\Controller\Web;
 
+use App\Controller\BaseController;
 use App\Repository\AdminRepository;
-use Exception;
 use Symfony\Bundle\FrameworkBundle\Controller\AbstractController;
 use Symfony\Component\HttpFoundation\Response;
 use Symfony\Component\Routing\Attribute\Route;
 
 
-class AdminController extends AbstractController
+class TestController extends BaseController
 {
-    // #[Route('/list', name: 'admin_list')]
-    public function index(AdminRepository $repo): Response
+
+    #[Route('/test1', name: 'test1')]
+    public function test1(): Response
+    {
+
+
+        $number = random_int(0, 5555);
+
+        return $this->json($number);
+    }
+
+    #[Route('/test2', name: 'test2')]
+    public function test2(AdminRepository $repo): Response
     {
         // ========== 各种查询示例 ==========
         //1. 查询全部
@@ -42,6 +53,4 @@ class AdminController extends AbstractController
 
         return $this->json($random);
     }
-
-
 }
