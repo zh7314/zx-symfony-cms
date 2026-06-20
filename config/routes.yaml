@@ -13,10 +13,8 @@ controllers:
 # 显式路由定义 和 注解都市同样可以一起使用
 api_admin_login:
     path: /api/admin/login
-    controller: App\Controller\AdminController::index
+    controller: App\Controller\IndexController::login
     methods: [ POST ]
-    requirements:
-        max: '\d+'
 #    defaults:
 #        _middleware: [ 'App\Middleware\AdminMiddleware' ]
 
