@@ -1,0 +1,103 @@
+# 后台管理路由组
+
+# 基础路由
+api_admin_uploadPic:
+    path: /uploadPic
+    controller: App\Controller\Admin\IndexController::uploadPic
+    methods: [ POST ]
+
+api_admin_uploadFile:
+    path: /uploadFile
+    controller: App\Controller\Admin\IndexController::uploadFile
+    methods: [ POST ]
+
+api_admin_getMenu:
+    path: /getMenu
+    controller: App\Controller\Admin\IndexController::getMenu
+    methods: [ POST ]
+
+api_admin_getInfo:
+    path: /getInfo
+    controller: App\Controller\Admin\IndexController::getInfo
+    methods: [ POST ]
+
+api_admin_logout:
+    path: /logout
+    controller: App\Controller\Admin\IndexController::logout
+    methods: [ POST ]
+
+api_admin_getVersion:
+    path: /getVersion
+    controller: App\Controller\Admin\IndexController::getVersion
+    methods: [ POST ]
+
+api_admin_changePwd:
+    path: /changePwd
+    controller: App\Controller\Admin\IndexController::changePwd
+    methods: [ POST ]
+
+api_admin_getGroupTree:
+    path: /getGroupTree
+    controller: App\Controller\Admin\IndexController::getGroupTree
+    methods: [ POST ]
+
+api_admin_getMenuTree:
+    path: /getMenuTree
+    controller: App\Controller\Admin\IndexController::getMenuTree
+    methods: [ POST ]
+
+api_admin_getDownloadCateTree:
+    path: /getDownloadCateTree
+    controller: App\Controller\Admin\IndexController::getDownloadCateTree
+    methods: [ POST ]
+
+api_admin_getNewsCateTree:
+    path: /getNewsCateTree
+    controller: App\Controller\Admin\IndexController::getNewsCateTree
+    methods: [ POST ]
+
+api_admin_getProductCateTree:
+    path: /getProductCateTree
+    controller: App\Controller\Admin\IndexController::getProductCateTree
+    methods: [ POST ]
+
+api_admin_getVideoCateTree:
+    path: /getVideoCateTree
+    controller: App\Controller\Admin\IndexController::getVideoCateTree
+    methods: [ POST ]
+
+api_admin_getBannerCateTree:
+    path: /getBannerCateTree
+    controller: App\Controller\Admin\IndexController::getBannerCateTree
+    methods: [ POST ]
+
+# 管理员管理
+api_admin_admin_getList:
+    path: /admin/getList
+    controller: App\Controller\Admin\AdminController::getList
+    methods: [ POST ]
+
+api_admin_admin_getAll:
+    path: /admin/getAll
+    controller: App\Controller\Admin\AdminController::getAll
+    methods: [ POST ]
+
+api_admin_admin_getOne:
+    path: /admin/getOne
+    controller: App\Controller\Admin\AdminController::getOne
+    methods: [ POST ]
+
+api_admin_admin_add:
+    path: /admin/add
+    controller: App\Controller\Admin\AdminController::add
+    methods: [ POST ]
+
+api_admin_admin_save:
+    path: /admin/save
+    controller: App\Controller\Admin\AdminController::save
+    methods: [ POST ]
+
+api_admin_admin_delete:
+    path: /admin/delete
+    controller: App\Controller\Admin\AdminController::delete
+    methods: [ POST ]

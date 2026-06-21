@@ -66,7 +66,7 @@ class LoginService
         $data['userInfo']['userName'] = $admin->realName;
         $data['tokenTime'] = GlobalCode::TOKEN_TIME;
         $data['tokenKey'] = GlobalCode::API_TOKEN;
-
+//        throw new Exception('验证码错误');
         return $data;
     }
 
