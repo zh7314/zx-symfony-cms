@@ -70,22 +70,26 @@ class LoginService
         return $data;
     }
 
-    public static function logout(int $adminId = 0)
+    public function logout(int $adminId = 0)
     {
         //清除token
-        $admin = Admin::where('id', $adminId)->first();
+//        $admin = Admin::where('id', $adminId)->first();
+
+        $admin = $this->adminRepo->findOneBy(['id' => $adminId]);
         if ($admin == null) {
             return null;
         }
         $admin->token = '';
-        $res = $admin->save();
-        if ($res == false) {
-            throw new Exception('退出失败，请联系管理员');
-        }
-        return $res;
+        $this->em->persist($admin);
+        $this->em->flush();
+//        $res = $admin->save();
+//        if ($res == false) {
+//            throw new Exception('退出失败，请联系管理员');
+//        }
+        return true;
     }
 
-    public static function getInfo(int $adminId = 0)
+    public function getInfo(int $adminId = 0)
     {
         if (empty($adminId)) {
             throw new Exception('id参数缺失');
@@ -104,7 +108,7 @@ class LoginService
         return $data;
     }
 
-    public static function getMenu(int $adminId = 0)
+    public function getMenu(int $adminId = 0)
     {
         if (empty($adminId)) {
             throw new Exception('id参数缺失');
@@ -146,12 +150,12 @@ class LoginService
         return $data;
     }
 
-    public static function getVersion()
+    public function getVersion()
     {
         return '1.6.9';
     }
 
-    public static function changePwd(array $where = [])
+    public function changePwd(array $where = [])
     {
         if (empty($where['id'])) {
             throw new Exception('用户id不能为空');
