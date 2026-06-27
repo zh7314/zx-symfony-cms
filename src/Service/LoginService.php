@@ -76,8 +76,6 @@ class LoginService
     public function logout(int $adminId = 0)
     {
         //清除token
-//        $admin = Admin::where('id', $adminId)->first();
-
         $admin = $this->adminRepo->findOneBy(['id' => $adminId]);
         if ($admin == null) {
             return null;
@@ -85,10 +83,6 @@ class LoginService
         $admin->token = '';
         $this->em->persist($admin);
         $this->em->flush();
-//        $res = $admin->save();
-//        if ($res == false) {
-//            throw new Exception('退出失败，请联系管理员');
-//        }
         return true;
     }
 
@@ -97,26 +91,26 @@ class LoginService
         if (empty($adminId)) {
             throw new Exception('id参数缺失');
         }
-        $admin = Admin::where('id', $adminId)->first();
+        $admin = $this->adminRepo->findOneBy(['id' => $adminId]);
         if ($admin == null) {
             throw new Exception('用户不存在');
         }
 
         $data = [];
-        $data['name'] = $admin->real_name;
-        $data['avatar'] = URL::to($admin->avatar);
+        $data['name'] = $admin->realName;
+        $data['avatar'] = url_to($admin->avatar);
         $data['introduction'] = 'admin';
         $data['roles'][] = 'admin';
 
         return $data;
     }
 
-    public function getMenu(int $adminId = 0)
+    public function getMenu(int $adminId = 0, CommonService $commonService)
     {
         if (empty($adminId)) {
             throw new Exception('id参数缺失');
         }
-        $admin = Admin::where('id', $adminId)->first();
+        $admin = $this->adminRepo->findOneBy(['id' => $adminId]);
         if ($admin == null) {
             throw new Exception('用户不存在');
         }

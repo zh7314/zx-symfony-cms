@@ -5,11 +5,9 @@ namespace App\Controller\Admin;
 use App\Controller\BaseController;
 use App\Repository\AdminRepository;
 use App\Service\LoginService;
-use App\Services\Admin\CommonService;
+use App\Service\CommonService;
 use Doctrine\ORM\EntityManagerInterface;
 use Exception;
-use Illuminate\Support\Facades\DB;
-use Illuminate\Support\Facades\URL;
 use Symfony\Component\HttpFoundation\Request;
 use Symfony\Component\HttpFoundation\Response;
 use Throwable;
@@ -55,8 +53,6 @@ class IndexController extends BaseController
 
             $adminId = parameterCheck($request->attributes->get('admin_id'), 'int', '');
 
-            return $this->success($adminId);
-
             $data = $loginService->logout($adminId);
 
             return $this->success($data);
@@ -65,13 +61,13 @@ class IndexController extends BaseController
         }
     }
 
-    public function getInfo(Request $request)
+    public function getInfo(Request $request, LoginService $loginService)
     {
         try {
 
-            $adminId = parameterCheck($request->admin_id, 'string', '');
+            $adminId = parameterCheck($request->attributes->get('admin_id'), 'int', '');
 
-            $data = LoginService::getInfo($adminId);
+            $data = $loginService->getInfo($adminId);
 
             return $this->success($data);
         } catch (Throwable $e) {
@@ -79,13 +75,13 @@ class IndexController extends BaseController
         }
     }
 
-    public function getMenu(Request $request)
+    public function getMenu(Request $request, LoginService $loginService)
     {
         try {
 
-            $adminId = parameterCheck($request->admin_id, 'string', '');
+            $adminId = parameterCheck($request->attributes->get('admin_id'), 'int', '');
 
-            $data = LoginService::getMenu($adminId);
+            $data = $loginService->getMenu($adminId);
 
             return $this->success($data);
         } catch (Throwable $e) {

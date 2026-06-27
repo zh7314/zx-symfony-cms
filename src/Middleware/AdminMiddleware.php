@@ -54,18 +54,18 @@ class AdminMiddleware
                 throw new Exception('账号已被禁用');
             }
 
-            $requestUrl = $request->getPathInfo();
-            try {
-                CommonService::permissionCheck($admin->id, $requestUrl);
-            } catch (Exception $e) {
-                $response = new JsonResponse([
-                    GlobalCode::CODE => GlobalCode::GRANT,
-                    GlobalCode::MSG => $e->getMessage(),
-                    GlobalCode::DATA => null
-                ]);
-                $event->setResponse($response);
-                return;
-            }
+//            $requestUrl = $request->getPathInfo();
+//            try {
+//                CommonService::permissionCheck($admin->id, $requestUrl);
+//            } catch (Exception $e) {
+//                $response = new JsonResponse([
+//                    GlobalCode::CODE => GlobalCode::GRANT,
+//                    GlobalCode::MSG => $e->getMessage(),
+//                    GlobalCode::DATA => null
+//                ]);
+//                $event->setResponse($response);
+//                return;
+//            }
 
             $request->attributes->set('admin_id', $admin->id);
             $request->attributes->set('admin', $admin);

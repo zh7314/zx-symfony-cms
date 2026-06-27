@@ -15,7 +15,7 @@ class CommonService
     protected static $allowUrl = ['/api/admin/main', '/api/admin/login', '/api/admin/main', '/api/admin/logout', '/api/admin/upload', '/api/admin/adminPermission/getMenu', '/api/admin/adminPermission/getPermissionTree', '/api/admin/getInfo'];
 
     //获取菜单数据
-    public static function getMenu(int $adminId = 0, int $isAdmin = 10)
+    public function getMenu(int $adminId = 0, int $isAdmin = 10)
     {
         if (empty($adminId)) {
             throw new Exception('管理员ID为空');
@@ -37,7 +37,7 @@ class CommonService
     }
 
     //过滤菜单，只做到3层过滤，超过4层不支持，第三层作为具体菜单层
-    public static function filterMenu(array $menu = [], int $adminId = 0)
+    public function filterMenu(array $menu = [], int $adminId = 0)
     {
         $permission = self::getCurrentAdminPermission($adminId);
         if (empty($permission)) {
@@ -66,7 +66,7 @@ class CommonService
     }
 
     //获取当前用户的权限ID集合数组
-    public static function getCurrentAdminPermission(int $adminId = 0, bool $father = true)
+    public function getCurrentAdminPermission(int $adminId = 0, bool $father = true)
     {
         $admin = Admin::where('id', $adminId)->first(['admin_group_ids']);
         if ($admin == null) {
@@ -129,7 +129,7 @@ class CommonService
     }
 
     //生成下拉菜单树数据
-    public static function pullTree(array $arr = [], $parent = 0, string $parentKey = 'parent_id', int $level = 0, string $nameKey = 'name')
+    public function pullTree(array $arr = [], $parent = 0, string $parentKey = 'parent_id', int $level = 0, string $nameKey = 'name')
     {
         static $pullTree = [];
         foreach ($arr as $v) {
@@ -148,7 +148,7 @@ class CommonService
      * 注意超级管理员最好只有一个，可以通过更改store_id 登录所有的店铺后台，这个权限最好不要随便给，因为删除的权限给的都是ID=1的账号
      */
 
-    public static function permissionCheck(int $adminId = 0, string $requestUrl = '')
+    public function permissionCheck(int $adminId = 0, string $requestUrl = '')
     {
         $admin = Admin::where('id', $adminId)->first();
         if ($admin == null) {
@@ -186,7 +186,7 @@ class CommonService
     }
 
     //根据权限ids获取权限url数组
-    public static function getPermissionUrl(array $idsArray = [])
+    public function getPermissionUrl(array $idsArray = [])
     {
         return AdminPermission::whereIn('id', $idsArray)->get()->toArray();
     }
@@ -232,7 +232,7 @@ class CommonService
     }
 
     //全局通用文件上传组件
-    public static function uploadFile(UploadedFile $uploadedFile, array $acceptExt, string $fileType = 'image')
+    public function uploadFile(UploadedFile $uploadedFile, array $acceptExt, string $fileType = 'image')
     {
         $ext = $uploadedFile->clientExtension();
         if (!in_array($ext, $acceptExt)) {
@@ -269,7 +269,7 @@ class CommonService
     }
 
     //检测文件是否合法
-    public static function checkMimeType(UploadedFile $uploadedFile, string $ext = '')
+    public function checkMimeType(UploadedFile $uploadedFile, string $ext = '')
     {
         try {
             $filePath = $uploadedFile->getPathname();
@@ -295,7 +295,7 @@ class CommonService
     }
 
     //格式化菜单，兼容 scui
-    public static function formatMenu(array $array = [])
+    public function formatMenu(array $array = [])
     {
 //        pp($array);
 
@@ -323,7 +323,7 @@ class CommonService
         return $newArray;
     }
 
-    public static function getGroupTree(array $array = [])
+    public function getGroupTree(array $array = [])
     {
         $group = AdminGroup::orderBy('sort', 'asc')->orderBy('id', 'asc')->get()->toArray();
 
@@ -334,7 +334,7 @@ class CommonService
         return self::treeMenu($group);
     }
 
-    public static function getMenuTree(array $array = [])
+    public function getMenuTree(array $array = [])
     {
         $permission = AdminPermission::orderBy('sort', 'asc')->orderBy('id', 'asc')->get()->toArray();
 
@@ -345,7 +345,7 @@ class CommonService
         return self::treeMenu($permission);
     }
 
-    public static function getdownloadCateTree(array $array = [])
+    public function getdownloadCateTree(array $array = [])
     {
         $cate = DownloadCate::orderBy('sort', 'asc')->orderBy('id', 'asc')->get()->toArray();
 
@@ -356,7 +356,7 @@ class CommonService
         return self::treeMenu($cate);
     }
 
-    public static function getNewsCateTree(array $array = [])
+    public function getNewsCateTree(array $array = [])
     {
         $cate = NewsCate::orderBy('sort', 'asc')->orderBy('id', 'asc')->get()->toArray();
 
@@ -367,7 +367,7 @@ class CommonService
         return self::treeMenu($cate);
     }
 
-    public static function getProductCateTree(array $array = [])
+    public function getProductCateTree(array $array = [])
     {
         $cate = ProductCate::orderBy('sort', 'asc')->orderBy('id', 'asc')->get()->toArray();
 
@@ -378,7 +378,7 @@ class CommonService
         return self::treeMenu($cate);
     }
 
-    public static function getVideoCateTree(array $array = [])
+    public function getVideoCateTree(array $array = [])
     {
         $cate = VideoCate::orderBy('sort', 'asc')->orderBy('id', 'asc')->get()->toArray();
 
@@ -389,7 +389,7 @@ class CommonService
         return self::treeMenu($cate);
     }
 
-    public static function getBannerCateTree(array $array = [])
+    public function getBannerCateTree(array $array = [])
     {
         $cate = BannerCate::orderBy('sort', 'asc')->orderBy('id', 'asc')->get()->toArray();
 
