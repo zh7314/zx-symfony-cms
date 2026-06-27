@@ -14,12 +14,11 @@ controllers:
 api_admin_login:
     path: /api/admin/login
     controller: App\Controller\Admin\IndexController::login
-    methods: [POST]
+    methods: [ POST ]
 
 # 后台管理路由组 - 需要验证的路由
 api_admin:
     resource: routes/admin.yaml
     prefix: /api/admin
-    # 可以在这里添加共同的配置，比如中间件
-    # defaults:
-    #     _middleware: [ 'App\Middleware\AdminMiddleware' ]
+    defaults:
+        _admin_auth: true

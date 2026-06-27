@@ -6,6 +6,7 @@ use App\Repository\AdminRepository;
 use App\Service\CommonService;
 use App\Util\GlobalCode;
 use App\Util\RedisCode;
+use App\Util\Url;
 use Doctrine\ORM\EntityManagerInterface;
 use Exception;
 
@@ -13,7 +14,8 @@ class LoginService
 {
     public function __construct(
         protected AdminRepository        $adminRepo,
-        protected EntityManagerInterface $em
+        protected EntityManagerInterface $em,
+        private Url                      $url
     )
     {
     }
@@ -48,7 +50,7 @@ class LoginService
 
         $token = getToken($admin->id);
 
-        $admin->token_time = date('Y-m-d H:i:s', time());
+        $admin->tokenTime = new \DateTime();
         $admin->token = $token;
         // 标记实体
         $this->em->persist($admin);
@@ -62,7 +64,8 @@ class LoginService
         $data['userInfo']['role'][] = ["SA", "admin", "Auditor"];
         $data['userInfo']['userId'] = $admin->id;
 //        $data['userInfo']['avatar'] = URL::to($admin->avatar);
-        $data['userInfo']['avatar'] = $admin->avatar;
+//        $data['userInfo']['avatar'] = url_to($admin->avatar);
+        $data['userInfo']['avatar'] = $this->url->asset($admin->avatar);
         $data['userInfo']['userName'] = $admin->realName;
         $data['tokenTime'] = GlobalCode::TOKEN_TIME;
         $data['tokenKey'] = GlobalCode::API_TOKEN;

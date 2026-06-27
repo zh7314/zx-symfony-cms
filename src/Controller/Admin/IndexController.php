@@ -28,10 +28,10 @@ class IndexController extends BaseController
 
     public function login(Request $request, LoginService $loginService): Response
     {
-        try {
-            $conn = $this->em->getConnection();
-            $conn->beginTransaction(); // 等价 DB::beginTransaction()
+        $conn = $this->em->getConnection();
+        $conn->beginTransaction(); // 等价 DB::beginTransaction()
 
+        try {
 
             $username = $this->input($request, 'username', '', 'string');
             $password = $this->input($request, 'password', '', 'string');
@@ -49,13 +49,15 @@ class IndexController extends BaseController
         }
     }
 
-    public function logout(Request $request)
+    public function logout(Request $request, LoginService $loginService)
     {
         try {
 
-            $adminId = parameterCheck($request->admin_id, 'string', '');
+            $adminId = parameterCheck($request->attributes->get('admin_id'), 'int', '');
 
-            $data = LoginService::logout($adminId);
+            return $this->success($adminId);
+
+            $data = $loginService->logout($adminId);
 
             return $this->success($data);
         } catch (Throwable $e) {

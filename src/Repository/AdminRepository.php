@@ -24,6 +24,11 @@ class AdminRepository extends ServiceEntityRepository
         $id = $conn->executeQuery($sql)->fetchOne();
         return $id ? $this->find($id) : null;
     }
+
+    public function findOneByToken(string $token): ?Admin
+    {
+        return $this->findOneBy(['token' => $token]);
+    }
     //    /**
     //     * @return Admin[] Returns an array of Admin objects
     //     */

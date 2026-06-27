@@ -1045,3 +1045,43 @@ if (!function_exists('mb_padding_str')) {
     }
 
 }
+
+/**
+ * 模仿 Laravel URL::to() 方法
+ * 将相对路径转换为完整的 URL
+ *
+ * @param string|null $path 相对路径，如 /upload/avatar/xxx.jpg
+ * @param bool $secure 是否使用 HTTPS
+ * @return string 完整 URL
+ */
+if (!function_exists('url_to')) {
+
+    function url_to(?string $path = null, bool $secure = false): string
+    {
+        if ($path === null || $path === '') {
+            return $_ENV['DEFAULT_URI'] ?? 'http://localhost';
+        }
+
+        // 如果已经是完整 URL，直接返回
+        if (str_starts_with($path, 'http://') || str_starts_with($path, 'https://')) {
+            return $path;
+        }
+
+        // 获取基础 URL
+        $baseUrl = $_ENV['DEFAULT_URI'] ?? 'http://localhost';
+
+        // 移除末尾斜杠
+        $baseUrl = rtrim($baseUrl, '/');
+
+        // 确保路径以斜杠开头
+        $path = '/' . ltrim($path, '/');
+
+        // 处理 HTTPS
+        if ($secure) {
+            $baseUrl = str_replace('http://', 'https://', $baseUrl);
+        }
+
+        return $baseUrl . $path;
+    }
+
+}

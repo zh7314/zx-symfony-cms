@@ -19,5 +19,10 @@ services:
     App\:
         resource: '../src/'
 
+    # Admin 中间件 - Token 验证（priority 必须低于路由匹配的 32）
+    App\Middleware\AdminMiddleware:
+        tags:
+            - { name: kernel.event_listener, event: kernel.request, priority: 10 }
+
     # add more service definitions when explicit configuration is needed
     # please note that last definitions always *replace* previous ones
