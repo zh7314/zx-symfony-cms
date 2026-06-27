@@ -20,10 +20,6 @@ class IndexController extends BaseController
     {
     }
 
-    /**
-     * @throws Exception
-     */
-
     public function login(Request $request, LoginService $loginService): Response
     {
         $conn = $this->em->getConnection();
@@ -90,16 +86,16 @@ class IndexController extends BaseController
     }
 
 
-    public function uploadPic(Request $request)
+    public function uploadPic(Request $request, CommonService $commonService)
     {
-        $file = $request->file('file');
+        $file = $request->files->get('file');
 
         try {
             if ($file == null) {
                 throw new Exception('未找到上传文件');
             }
-            $data = CommonService::uploadFile($file, ['jpg', 'jpeg', 'png', 'mbp', 'gif']);
-            $data['src'] = URL::to($data['src']);
+            $data = $commonService->uploadFile($file, ['jpg', 'jpeg', 'png', 'mbp', 'gif']);
+            $data['src'] = url_to($data['src']);
 
             return $this->success($data, '上传成功');
         } catch (Throwable $e) {
@@ -107,16 +103,16 @@ class IndexController extends BaseController
         }
     }
 
-    public function uploadFile(Request $request)
+    public function uploadFile(Request $request, CommonService $commonService)
     {
-        $file = $request->file('file');
+        $file = $request->files->get('file');
 
         try {
             if ($file == null) {
                 throw new Exception('未找到上传文件');
             }
-            $data = CommonService::uploadFile($file, ['xls', 'xlsx', 'pdf', 'xls', 'xlsx', 'doc', 'docx', 'ppt', 'zip', 'pptx', 'mp4', 'flv'], 'file');
-            $data['src'] = URL::to($data['src']);
+            $data = $commonService->uploadFile($file, ['xls', 'xlsx', 'pdf', 'xls', 'xlsx', 'doc', 'docx', 'ppt', 'zip', 'pptx', 'mp4', 'flv'], 'file');
+            $data['src'] = url_to($data['src']);
 
             return $this->success($data, '上传成功');
         } catch (Throwable $e) {
@@ -124,13 +120,10 @@ class IndexController extends BaseController
         }
     }
 
-    public function getVersion(Request $request)
+    public function getVersion(Request $request, LoginService $loginService)
     {
         try {
-
-            $data = LoginService::getVersion();
-
-//            return $this->grant(new Exception('sssss'));
+            $data = $loginService->getVersion();
 
             return $this->success($data);
         } catch (Throwable $e) {
@@ -138,45 +131,34 @@ class IndexController extends BaseController
         }
     }
 
-    public function changePwd(Request $request)
+    public function changePwd(Request $request, LoginService $loginService)
     {
 
-        DB::beginTransaction();
+        $conn = $this->em->getConnection();
+        $conn->beginTransaction(); // 等价 DB::beginTransaction()
         try {
             $where = [];
-            $where['id'] = parameterCheck($request->input('admin_id'), 'int', 0);
+            $where['id'] = parameterCheck($request->attributes->get('admin_id'), 'int', '');
 
-            $where['userPassword'] = parameterCheck($request->input('userPassword'), 'string', '');
-            $where['newPassword'] = parameterCheck($request->input('newPassword'), 'string', '');
-            $where['confirmNewPassword'] = parameterCheck($request->input('confirmNewPassword'), 'string', '');
+            $where['userPassword'] = $this->input($request, 'userPassword', '', 'string');
+            $where['newPassword'] = $this->input($request, 'newPassword', '', 'string');
+            $where['confirmNewPassword'] = $this->input($request, 'confirmNewPassword', '', 'string');
 
-            $data = LoginService::changePwd($where);
+            $data = $loginService->changePwd($where);
 
-            DB::commit();
+            $conn->commit();
             return $this->success($data);
         } catch (Throwable $e) {
-            DB::rollBack();
+            $conn->rollBack();
             return $this->fail($e);
         }
     }
 
-    public function getGroupTree(Request $request)
+    public function getGroupTree(Request $request, CommonService $commonService)
     {
         try {
 
-            $data = CommonService::getGroupTree();
-
-            return $this->success($data);
-        } catch (Throwable $e) {
-            return $this->fail($e);
-        }
-    }
-
-    public function getMenuTree(Request $request)
-    {
-        try {
-
-            $data = CommonService::getMenuTree();
+            $data = $commonService->getGroupTree();
 
             return $this->success($data);
         } catch (Throwable $e) {
@@ -184,11 +166,11 @@ class IndexController extends BaseController
         }
     }
 
-    public function getdownloadCateTree(Request $request)
+    public function getMenuTree(Request $request, CommonService $commonService)
     {
         try {
 
-            $data = CommonService::getdownloadCateTree();
+            $data = $commonService->getMenuTree();
 
             return $this->success($data);
         } catch (Throwable $e) {
@@ -196,11 +178,11 @@ class IndexController extends BaseController
         }
     }
 
-    public function getNewsCateTree(Request $request)
+    public function getDownloadCateTree(Request $request, CommonService $commonService)
     {
         try {
 
-            $data = CommonService::getNewsCateTree();
+            $data = $commonService->getDownloadCateTree();
 
             return $this->success($data);
         } catch (Throwable $e) {
@@ -208,11 +190,11 @@ class IndexController extends BaseController
         }
     }
 
-    public function getProductCateTree(Request $request)
+    public function getNewsCateTree(Request $request, CommonService $commonService)
     {
         try {
 
-            $data = CommonService::getProductCateTree();
+            $data = $commonService->getNewsCateTree();
 
             return $this->success($data);
         } catch (Throwable $e) {
@@ -220,11 +202,11 @@ class IndexController extends BaseController
         }
     }
 
-    public function getVideoCateTree(Request $request)
+    public function getProductCateTree(Request $request, CommonService $commonService)
     {
         try {
 
-            $data = CommonService::getVideoCateTree();
+            $data = $commonService->getProductCateTree();
 
             return $this->success($data);
         } catch (Throwable $e) {
@@ -232,11 +214,23 @@ class IndexController extends BaseController
         }
     }
 
-    public function getBannerCateTree(Request $request)
+    public function getVideoCateTree(Request $request, CommonService $commonService)
     {
         try {
 
-            $data = CommonService::getBannerCateTree();
+            $data = $commonService->getVideoCateTree();
+
+            return $this->success($data);
+        } catch (Throwable $e) {
+            return $this->fail($e);
+        }
+    }
+
+    public function getBannerCateTree(Request $request, CommonService $commonService)
+    {
+        try {
+
+            $data = $commonService->getBannerCateTree();
 
             return $this->success($data);
         } catch (Throwable $e) {

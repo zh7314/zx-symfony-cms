@@ -15,7 +15,8 @@ class LoginService
     public function __construct(
         protected AdminRepository        $adminRepo,
         protected EntityManagerInterface $em,
-        private Url                      $url
+        protected Url                    $url,
+        protected CommonService          $commonService,
     )
     {
     }
@@ -105,7 +106,7 @@ class LoginService
         return $data;
     }
 
-    public function getMenu(int $adminId = 0, CommonService $commonService)
+    public function getMenu(int $adminId = 0)
     {
         if (empty($adminId)) {
             throw new Exception('id参数缺失');
@@ -119,8 +120,8 @@ class LoginService
         $data['dashboardGrid'] = ["welcome", "ver", "time", "progress", "echarts", "about"];
         $data['permissions'] = ["list.add", "list.edit", "list.delete", "user.add", "user.edit", "user.delete"];
 
-        $data['menu'] = CommonService::getMenu($admin->id, $admin->is_admin);
-        $data['menu'] = CommonService::orderedArray($data['menu']);
+        $data['menu'] = $this->commonService->getMenu($admin->id, $admin->isAdmin);
+        $data['menu'] = $this->commonService->orderedArray($data['menu']);
 
 //        $t = [];
 //        $t['0']['name'] = '首页';
@@ -166,7 +167,7 @@ class LoginService
         if (empty($where['confirmNewPassword'])) {
             throw new Exception('用户新确认密码不能为空');
         }
-        $admin = Admin::where('id', $where['id'])->first();
+        $admin = $this->adminRepo->findOneBy(['id' => $where['id']]);
         if ($admin == null) {
             throw new Exception('该用户不存在');
         }
@@ -177,11 +178,11 @@ class LoginService
         if ($where['newPassword'] != $where['confirmNewPassword']) {
             throw new Exception('新密码不一样');
         }
-        $admin->password = md5(md5($where['userPassword'] . $admin->salt));
-        $res = $admin->save();
-        if ($res == false) {
-            throw new Exception('修改密码失败');
-        }
-        return $res;
+        $admin->password = md5(md5($where['newPassword'] . $admin->salt));
+        //修改密码之后token清空
+        $admin->token = null;
+        $this->em->persist($admin);
+        $this->em->flush();
+        return true;
     }
 }

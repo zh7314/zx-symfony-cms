@@ -1,191 +1,250 @@
 <?php
 
-namespace App\Services;
+namespace App\Service;
 
-use App\Models\Admin;
+use App\Entity\Admin;
+use App\Repository\AdminRepository;
+use Doctrine\ORM\EntityManagerInterface;
 use Exception;
-use App\Util\GlobalCode;
 use App\Util\GlobalMsg;
 
 class AdminService
 {
-
-    public static function getList(array $where = [], int $page = 0, int $pageSize = 0)
+    public function __construct(
+        protected AdminRepository        $adminRepo,
+        protected EntityManagerInterface $em
+    )
     {
-        $admin = new Admin();
+    }
 
+    public function getList(array $where = [], int $page = 0, int $pageSize = 0): array
+    {
+        $qb = $this->adminRepo->createQueryBuilder('a');
+
+        // 构建查询条件
         if (!empty($where['avatar'])) {
-            $admin = $admin->where('avatar', $where['avatar']);
+            $qb->andWhere('a.avatar = :avatar')->setParameter('avatar', $where['avatar']);
         }
         if (!empty($where['email'])) {
-            $admin = $admin->where('email', $where['email']);
+            $qb->andWhere('a.email = :email')->setParameter('email', $where['email']);
         }
         if (!empty($where['is_admin'])) {
-            $admin = $admin->where('is_admin', $where['is_admin']);
+            $qb->andWhere('a.isAdmin = :isAdmin')->setParameter('isAdmin', $where['is_admin']);
         }
         if (!empty($where['login_ip'])) {
-            $admin = $admin->where('login_ip', $where['login_ip']);
+            $qb->andWhere('a.loginIp = :loginIp')->setParameter('loginIp', $where['login_ip']);
         }
         if (!empty($where['mobile'])) {
-            $admin = $admin->where('mobile', $where['mobile']);
+            $qb->andWhere('a.mobile = :mobile')->setParameter('mobile', $where['mobile']);
         }
         if (!empty($where['name'])) {
-            $admin = $admin->where('name', $where['name']);
-        }
-        if (!empty($where['password'])) {
-            $admin = $admin->where('password', $where['password']);
+            $qb->andWhere('a.name = :name')->setParameter('name', $where['name']);
         }
         if (!empty($where['real_name'])) {
-            $admin = $admin->where('real_name', $where['real_name']);
-        }
-        if (!empty($where['salt'])) {
-            $admin = $admin->where('salt', $where['salt']);
+            $qb->andWhere('a.realName = :realName')->setParameter('realName', $where['real_name']);
         }
         if (!empty($where['sex'])) {
-            $admin = $admin->where('sex', $where['sex']);
+            $qb->andWhere('a.sex = :sex')->setParameter('sex', $where['sex']);
         }
         if (!empty($where['sort'])) {
-            $admin = $admin->where('sort', $where['sort']);
+            $qb->andWhere('a.sort = :sort')->setParameter('sort', $where['sort']);
         }
         if (!empty($where['status'])) {
-            $admin = $admin->where('status', $where['status']);
+            $qb->andWhere('a.status = :status')->setParameter('status', $where['status']);
         }
 
-        $count = $admin->count();
+        // 统计总数
+        $countQb = clone $qb;
+        $count = (int)$countQb->select('COUNT(a.id)')->getQuery()->getSingleScalarResult();
 
+        // 分页
         if ($page > 0 && $pageSize > 0) {
-            $admin = $admin->forPage($page, $pageSize);
+            $qb->setFirstResult(($page - 1) * $pageSize)->setMaxResults($pageSize);
         }
 
-        $list = $admin->orderBy('id', 'desc')->get()->toArray();
+        // 排序并获取结果
+        $qb->orderBy('a.id', 'DESC');
+        $result = $qb->getQuery()->getArrayResult();
+
+        // 转换字段名为 snake_case
+        $list = array_map(function ($row) {
+            return [
+                'id' => $row['id'],
+                'name' => $row['name'],
+                'password' => $row['password'],
+                'salt' => $row['salt'],
+                'sex' => $row['sex'],
+                'email' => $row['email'],
+                'mobile' => $row['mobile'],
+                'login_ip' => $row['loginIp'],
+                'status' => $row['status'],
+                'avatar' => $row['avatar'],
+                'real_name' => $row['realName'],
+                'token_time' => $row['tokenTime']?->format('Y-m-d H:i:s'),
+                'admin_group_ids' => $row['adminGroupIds'],
+                'is_admin' => $row['isAdmin'],
+                'sort' => $row['sort'],
+                'create_at' => $row['createAt']?->format('Y-m-d H:i:s'),
+                'update_at' => $row['updateAt']?->format('Y-m-d H:i:s'),
+                'token' => $row['token'],
+            ];
+        }, $result);
 
         return ['count' => $count, 'list' => $list];
     }
 
-    public static function getAll(array $where = [])
+    public function getAll(array $where = []): array
     {
-        $admin = new Admin();
+        $qb = $this->adminRepo->createQueryBuilder('a');
 
+        // 构建查询条件
         if (!empty($where['avatar'])) {
-            $admin = $admin->where('avatar', $where['avatar']);
+            $qb->andWhere('a.avatar = :avatar')->setParameter('avatar', $where['avatar']);
         }
         if (!empty($where['email'])) {
-            $admin = $admin->where('email', $where['email']);
+            $qb->andWhere('a.email = :email')->setParameter('email', $where['email']);
         }
         if (!empty($where['is_admin'])) {
-            $admin = $admin->where('is_admin', $where['is_admin']);
+            $qb->andWhere('a.isAdmin = :isAdmin')->setParameter('isAdmin', $where['is_admin']);
         }
         if (!empty($where['login_ip'])) {
-            $admin = $admin->where('login_ip', $where['login_ip']);
+            $qb->andWhere('a.loginIp = :loginIp')->setParameter('loginIp', $where['login_ip']);
         }
         if (!empty($where['mobile'])) {
-            $admin = $admin->where('mobile', $where['mobile']);
+            $qb->andWhere('a.mobile = :mobile')->setParameter('mobile', $where['mobile']);
         }
         if (!empty($where['name'])) {
-            $admin = $admin->where('name', $where['name']);
-        }
-        if (!empty($where['password'])) {
-            $admin = $admin->where('password', $where['password']);
+            $qb->andWhere('a.name = :name')->setParameter('name', $where['name']);
         }
         if (!empty($where['real_name'])) {
-            $admin = $admin->where('real_name', $where['real_name']);
-        }
-        if (!empty($where['salt'])) {
-            $admin = $admin->where('salt', $where['salt']);
+            $qb->andWhere('a.realName = :realName')->setParameter('realName', $where['real_name']);
         }
         if (!empty($where['sex'])) {
-            $admin = $admin->where('sex', $where['sex']);
+            $qb->andWhere('a.sex = :sex')->setParameter('sex', $where['sex']);
         }
         if (!empty($where['sort'])) {
-            $admin = $admin->where('sort', $where['sort']);
+            $qb->andWhere('a.sort = :sort')->setParameter('sort', $where['sort']);
         }
         if (!empty($where['status'])) {
-            $admin = $admin->where('status', $where['status']);
+            $qb->andWhere('a.status = :status')->setParameter('status', $where['status']);
         }
 
-        return $admin->orderBy('id', 'desc')->get()->toArray();
+        // 排序并获取结果
+        $qb->orderBy('a.id', 'DESC');
+        $result = $qb->getQuery()->getArrayResult();
+
+        // 转换字段名为 snake_case
+        return array_map(function ($row) {
+            return [
+                'id' => $row['id'],
+                'name' => $row['name'],
+                'password' => $row['password'],
+                'salt' => $row['salt'],
+                'sex' => $row['sex'],
+                'email' => $row['email'],
+                'mobile' => $row['mobile'],
+                'login_ip' => $row['loginIp'],
+                'status' => $row['status'],
+                'avatar' => $row['avatar'],
+                'real_name' => $row['realName'],
+                'token_time' => $row['tokenTime']?->format('Y-m-d H:i:s'),
+                'admin_group_ids' => $row['adminGroupIds'],
+                'is_admin' => $row['isAdmin'],
+                'sort' => $row['sort'],
+                'create_at' => $row['createAt']?->format('Y-m-d H:i:s'),
+                'update_at' => $row['updateAt']?->format('Y-m-d H:i:s'),
+                'token' => $row['token'],
+            ];
+        }, $result);
     }
 
-    public static function getOne(int $id = 0)
+    public function getOne(int $id = 0): Admin
     {
-        $admin = Admin::where('id', $id)->first();
-        if ($admin == null) {
+        $admin = $this->adminRepo->find($id);
+        if ($admin === null) {
             throw new Exception(GlobalMsg::GET_HAS_NO);
         }
         return $admin;
     }
 
-    public static function add(array $where = [])
+    public function add(array $data = []): Admin
     {
-
-        $admin = new Admin();
-        if (!empty($where['id'])) {
+        if (!empty($data['id'])) {
             throw new Exception(GlobalMsg::ADD_ID);
         }
-        isset($where['admin_group_ids']) && $admin->admin_group_ids = $where['admin_group_ids'];
-        isset($where['avatar']) && $admin->avatar = $where['avatar'];
-        isset($where['email']) && $admin->email = $where['email'];
-        isset($where['is_admin']) && $admin->is_admin = $where['is_admin'];
-        isset($where['login_ip']) && $admin->login_ip = $where['login_ip'];
-        isset($where['mobile']) && $admin->mobile = $where['mobile'];
-        isset($where['name']) && $admin->name = $where['name'];
-        isset($where['password']) && $admin->password = md5(md5($where['password']));
-        isset($where['real_name']) && $admin->real_name = $where['real_name'];
-        isset($where['salt']) && $admin->salt = $where['salt'];
-        isset($where['sex']) && $admin->sex = $where['sex'];
-        isset($where['sort']) && $admin->sort = $where['sort'];
-        isset($where['status']) && $admin->status = $where['status'];
 
-        $res = $admin->save();
-        if ($res == false) {
-            throw new Exception(GlobalMsg::SAVE_FAIL);
-        }
-        return $res;
+        // 1. 创建实体
+        $admin = new Admin();
+            $data['name'] ?? $admin->setName($data['name']);
+            $data['password'] ?? $admin->setPassword(md5(md5($data['password'])));
+            $data['salt'] ?? $admin->setSalt($data['salt']);
+            $data['sex'] ?? $admin->setSex($data['sex']);
+            $data['email'] ?? $admin->setEmail($data['email']);
+            $data['mobile'] ?? $admin->setMobile($data['mobile']);
+            $data['login_ip'] ?? $admin->setLoginIp($data['login_ip']);
+            $data['status'] ?? $admin->setStatus($data['status']);
+            $data['avatar'] ?? $admin->setAvatar($data['avatar']);
+            $data['real_name'] ?? $admin->setRealName($data['real_name']);
+            $data['admin_group_ids'] ?? $admin->setAdminGroupIds($data['admin_group_ids']);
+            $data['is_admin'] ?? $admin->setIsAdmin($data['is_admin']);
+            $data['sort'] ?? $admin->setSort($data['sort']);
+        // createAt 和 updateAt 由 Entity 的 #[ORM\PrePersist] 自动维护
+
+        // 2. 交给EntityManager管理
+        $this->em->persist($admin);
+
+        // 3. 执行SQL写入数据库
+        $this->em->flush();
+
+        return $admin;
     }
 
-    public static function save(array $where = [])
+    public function save(array $data = []): Admin
     {
-        if (empty($where['id'])) {
+        if (empty($data['id'])) {
             throw new Exception(GlobalMsg::SAVE_NO_ID);
         }
-        $admin = Admin::where('id', $where['id'])->first();
-        if ($admin == null) {
+
+        $admin = $this->adminRepo->find($data['id']);
+        if ($admin === null) {
             throw new Exception(GlobalMsg::SAVE_HAS_NO);
         }
-//        p($where['admin_group_ids']);
-//        pp($admin->toArray());
 
-        isset($where['admin_group_ids']) && $admin->admin_group_ids = $where['admin_group_ids'];
-        isset($where['avatar']) && $admin->avatar = $where['avatar'];
-        isset($where['email']) && $admin->email = $where['email'];
-        isset($where['is_admin']) && $admin->is_admin = $where['is_admin'];
-        isset($where['login_ip']) && $admin->login_ip = $where['login_ip'];
-        isset($where['mobile']) && $admin->mobile = $where['mobile'];
-        isset($where['name']) && $admin->name = $where['name'];
-        !empty($where['password']) && $admin->password = md5(md5($where['password']));
-        isset($where['real_name']) && $admin->real_name = $where['real_name'];
-        isset($where['salt']) && $admin->salt = $where['salt'];
-        isset($where['sex']) && $admin->sex = $where['sex'];
-        isset($where['sort']) && $admin->sort = $where['sort'];
-        isset($where['status']) && $admin->status = $where['status'];
+        // 更新实体属性
+            $data['name'] ?? $admin->setName($data['name']);
+            $data['password'] ?? $admin->setPassword(md5(md5($data['password'])));
+            $data['salt'] ?? $admin->setSalt($data['salt']);
+            $data['sex'] ?? $admin->setSex($data['sex']);
+            $data['email'] ?? $admin->setEmail($data['email']);
+            $data['mobile'] ?? $admin->setMobile($data['mobile']);
+            $data['login_ip'] ?? $admin->setLoginIp($data['login_ip']);
+            $data['status'] ?? $admin->setStatus($data['status']);
+            $data['avatar'] ?? $admin->setAvatar($data['avatar']);
+            $data['real_name'] ?? $admin->setRealName($data['real_name']);
+            $data['admin_group_ids'] ?? $admin->setAdminGroupIds($data['admin_group_ids']);
+            $data['is_admin'] ?? $admin->setIsAdmin($data['is_admin']);
+            $data['sort'] ?? $admin->setSort($data['sort']);
+        // updateAt 由 Entity 的 #[ORM\PreUpdate] 自动维护
 
-        $res = $admin->save();
-        if ($res == false) {
-            throw new Exception(GlobalMsg::SAVE_FAIL);
-        }
-        return $res;
+        $this->em->persist($admin);
+        // 执行SQL写入数据库
+        $this->em->flush();
+
+        return $admin;
     }
 
-    public static function delete(int $id = 0)
+
+    public function delete(int $id = 0): bool
     {
-        $admin = Admin::where('id', $id)->first();
-        if ($admin == null) {
+        $admin = $this->adminRepo->find($id);
+        if ($admin === null) {
             throw new Exception(GlobalMsg::DEL_HAS_NO);
         }
-        $res = $admin->delete();
-        if ($res == false) {
-            throw new Exception(GlobalMsg::SAVE_FAIL);
-        }
-        return $res;
+
+        // 删除实体
+        $this->em->remove($admin);
+        $this->em->flush();
+
+        return true;
     }
 }

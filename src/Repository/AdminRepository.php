@@ -29,6 +29,28 @@ class AdminRepository extends ServiceEntityRepository
     {
         return $this->findOneBy(['token' => $token]);
     }
+
+    /**
+     * 保存实体
+     */
+    public function save(Admin $entity, bool $flush = false): void
+    {
+        $this->getEntityManager()->persist($entity);
+        if ($flush) {
+            $this->getEntityManager()->flush();
+        }
+    }
+
+    /**
+     * 删除实体
+     */
+    public function remove(Admin $entity, bool $flush = false): void
+    {
+        $this->getEntityManager()->remove($entity);
+        if ($flush) {
+            $this->getEntityManager()->flush();
+        }
+    }
     //    /**
     //     * @return Admin[] Returns an array of Admin objects
     //     */

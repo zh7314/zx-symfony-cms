@@ -9,6 +9,7 @@ use Doctrine\ORM\Mapping as ORM;
 
 #[ORM\Entity(repositoryClass: AdminRepository::class)]
 #[ORM\Table(name: 'admin', options: ['comment' => '管理员表'])]
+#[ORM\HasLifecycleCallbacks]
 class Admin
 {
     #[ORM\Id]
@@ -283,4 +284,25 @@ class Admin
 //            'token' => $this->token,
 //        ];
 //    }
+
+    // ==================== Lifecycle Callbacks 自动维护时间戳 ====================
+
+    /**
+     * 创建时自动设置时间
+     */
+    #[ORM\PrePersist]
+    public function onPrePersist(): void
+    {
+        $this->createAt = new \DateTime();
+        $this->updateAt = new \DateTime();
+    }
+
+    /**
+     * 更新时自动设置时间
+     */
+    #[ORM\PreUpdate]
+    public function onPreUpdate(): void
+    {
+        $this->updateAt = new \DateTime();
+    }
 }
